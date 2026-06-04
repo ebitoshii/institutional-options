@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Options Desk — Institutional Reference</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05070d;--s1:#090d18;--s2:#0e1424;--s3:#141b2e;--border:rgba(255,255,255,0.06);--border2:rgba(255,255,255,0.11);--gold:#c8a84b;--gold2:#e6c97a;--gold3:rgba(200,168,75,0.12);--teal:#2ec4a9;--teal2:rgba(46,196,169,0.12);--red:#e05555;--red2:rgba(224,85,85,0.1);--green:#3ec98a;--green2:rgba(62,201,138,0.1);--blue:#5a9cf5;--blue2:rgba(90,156,245,0.1);--amber:#e89a3c;--purple:#9b7fe8;--text:#dde2ef;--text2:#9aa3bc;--text3:#5e6880;--head:#eef1f9;--mono:'IBM Plex Mono',monospace;--sans:'IBM Plex Sans',sans-serif;--serif:'EB Garamond',Georgia,serif;--r:6px;--r2:10px;--r3:14px;--sidebar-w:220px;--header-h:52px;}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:14px;line-height:1.7;overflow-x:hidden;}
+::-webkit-scrollbar{width:5px;height:5px;}
+::-webkit-scrollbar-track{background:transparent;}
+::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.08);border-radius:3px;}
+#hdr{position:fixed;top:0;left:0;right:0;z-index:200;height:var(--header-h);background:rgba(5,7,13,0.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--border2);display:flex;align-items:center;padding:0 1.5rem;gap:1.5rem;}
+.hdr-logo{font-family:var(--mono);font-size:0.72rem;font-weight:600;color:var(--gold);letter-spacing:2px;text-transform:uppercase;white-space:nowrap;}
+.hdr-logo em{color:var(--text3);font-style:normal;font-weight:300;}
+.hdr-sep{width:1px;height:20px;background:var(--border2);flex-shrink:0;}
+#nav-tabs{display:flex;gap:1px;flex:1;overflow-x:auto;}
+#nav-tabs::-webkit-scrollbar{height:0;}
+.ntab{font-family:var(--mono);font-size:0.65rem;font-weight:500;letter-spacing:0.8px;text-transform:uppercase;color:var(--text3);padding:5px 11px;border-radius:var(--r);cursor:pointer;white-space:nowrap;transition:all 0.15s;border:none;background:none;}
+.ntab:hover{color:var(--text2);background:var(--s2);}
+.ntab.on{color:var(--gold);background:var(--gold3);}
+#shell{display:flex;margin-top:var(--header-h);}
+#sidebar{width:var(--sidebar-w);flex-shrink:0;background:var(--s1);border-right:1px solid var(--border);position:fixed;left:0;top:var(--header-h);bottom:0;overflow-y:auto;padding:1.2rem 0;}
+.sb-hd{font-family:var(--mono);font-size:0.58rem;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:var(--text3);padding:0.6rem 1.1rem 0.25rem;}
+.sb-item{display:block;padding:4px 1.1rem 4px 1.4rem;font-size:0.78rem;color:var(--text2);cursor:pointer;border-left:2px solid transparent;transition:all 0.12s;line-height:1.5;}
+.sb-item:hover{color:var(--gold2);border-left-color:rgba(200,168,75,0.4);background:var(--gold3);}
+#main{margin-left:var(--sidebar-w);flex:1;min-height:calc(100vh - var(--header-h));}
+.page{display:none;padding:3rem 3.5rem 5rem;}
+.page.on{display:block;}
+h1{font-family:var(--serif);font-size:2.6rem;font-weight:600;color:var(--head);line-height:1.2;margin-bottom:0.5rem;}
+h2{font-family:var(--serif);font-size:1.6rem;font-weight:600;color:var(--head);margin:3rem 0 1rem;padding-bottom:0.5rem;border-bottom:1px solid var(--border2);}
+h3{font-family:var(--sans);font-size:0.7rem;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--gold);margin:1.8rem 0 0.6rem;}
+p{color:var(--text2);margin-bottom:0.8rem;line-height:1.75;}
+strong{color:var(--text);font-weight:600;}
+.lead{font-family:var(--serif);font-size:1.05rem;color:var(--text);line-height:1.8;margin-bottom:2rem;padding-left:1rem;border-left:2px solid var(--gold);font-style:italic;}
+.f{display:block;background:var(--s2);border:1px solid var(--border2);border-radius:var(--r2);padding:1rem 1.5rem;margin:0.6rem 0;overflow-x:auto;text-align:center;}.f .katex-display{margin:0.2rem 0;}
+.f-block{background:var(--s2);border:1px solid var(--border2);border-radius:var(--r2);padding:1rem 1.25rem;margin:0.8rem 0;}
+.f-block .f{margin:0.2rem 0;}
+.f-lbl{font-family:var(--mono);font-size:0.6rem;color:var(--text3);letter-spacing:1px;text-transform:uppercase;margin-bottom:0.5rem;}
+.tbl-wrap{overflow-x:auto;margin:1rem 0;}
+table{width:100%;border-collapse:collapse;}
+thead th{font-family:var(--mono);font-size:0.6rem;letter-spacing:0.8px;text-transform:uppercase;color:var(--text3);padding:7px 10px;border-bottom:1px solid var(--border2);text-align:left;white-space:nowrap;background:var(--s1);}
+tbody td{padding:8px 10px;border-bottom:1px solid var(--border);font-size:0.83rem;color:var(--text2);vertical-align:top;}
+tbody tr:hover td{background:rgba(255,255,255,0.015);}
+.up{color:#3ec98a;}.dn{color:#e05555;}.nu{color:#5a9cf5;}.am{color:#e89a3c;}.pu{color:#9b7fe8;}.te{color:#2ec4a9;}.go{color:#c8a84b;}
+.grid{display:grid;gap:1rem;margin:1rem 0;}
+.g2{grid-template-columns:1fr 1fr;}.g3{grid-template-columns:1fr 1fr 1fr;}.g4{grid-template-columns:1fr 1fr 1fr 1fr;}
+.card{background:var(--s2);border:1px solid var(--border);border-radius:var(--r2);padding:1.1rem 1.2rem;transition:border-color 0.2s;}
+.card:hover{border-color:var(--border2);}
+.card-hd{font-weight:600;color:var(--head);font-size:0.88rem;margin-bottom:0.25rem;}
+.card-sub{font-family:var(--mono);font-size:0.63rem;color:var(--text3);margin-bottom:0.5rem;letter-spacing:0.5px;}
+.card p{font-size:0.82rem;color:var(--text2);margin:0;line-height:1.6;}
+.box{border-radius:var(--r2);padding:1rem 1.25rem;margin:1rem 0;border:1px solid;}
+.box-gold{background:var(--gold3);border-color:rgba(200,168,75,0.25);}
+.box-teal{background:var(--teal2);border-color:rgba(46,196,169,0.2);}
+.box-red{background:var(--red2);border-color:rgba(224,85,85,0.2);}
+.box-blue{background:var(--blue2);border-color:rgba(90,156,245,0.2);}
+.box-lbl{font-family:var(--mono);font-size:0.6rem;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:0.4rem;}
+.box-gold .box-lbl{color:var(--gold);}
+.box-teal .box-lbl{color:var(--teal);}
+.box-red .box-lbl{color:var(--red);}
+.box-blue .box-lbl{color:var(--blue);}
+.box p{font-size:0.85rem;color:var(--text);margin:0;line-height:1.65;}
+.tag{display:inline-block;font-family:var(--mono);font-size:0.6rem;padding:2px 7px;border-radius:4px;margin:0 3px 3px 0;font-weight:500;}
+.t-go{background:var(--gold3);color:var(--gold2);border:1px solid rgba(200,168,75,0.3);}
+.t-te{background:var(--teal2);color:var(--teal);border:1px solid rgba(46,196,169,0.3);}
+.t-bl{background:var(--blue2);color:var(--blue);border:1px solid rgba(90,156,245,0.3);}
+.t-am{background:rgba(232,154,60,0.1);color:var(--amber);border:1px solid rgba(232,154,60,0.3);}
+.t-pu{background:rgba(155,127,232,0.1);color:var(--purple);border:1px solid rgba(155,127,232,0.3);}
+.t-rd{background:rgba(224,85,85,0.1);color:#e05555;border:1px solid rgba(224,85,85,0.3);}
+.t-gr{background:rgba(62,201,138,0.1);color:#3ec98a;border:1px solid rgba(62,201,138,0.3);}
+.greek-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:1rem 0;}
+.gc{background:var(--s2);border:1px solid var(--border);border-radius:var(--r2);padding:1rem;text-align:center;}
+.gc-sym{font-family:var(--serif);font-size:2rem;color:var(--gold2);line-height:1;margin-bottom:3px;}
+.gc-name{font-family:var(--mono);font-size:0.58rem;text-transform:uppercase;letter-spacing:1px;color:var(--text3);margin-bottom:6px;}
+.gc-def{font-size:0.76rem;color:var(--text2);line-height:1.5;}
+.hero{background:var(--s1);border:1px solid var(--border);border-radius:var(--r3);padding:2.5rem 3rem;margin-bottom:2.5rem;position:relative;overflow:hidden;}
+.hero::after{content:'OPTIONS';position:absolute;right:-10px;top:50%;transform:translateY(-50%);font-family:var(--serif);font-size:9rem;font-weight:600;color:rgba(200,168,75,0.03);line-height:1;pointer-events:none;white-space:nowrap;}
+.hero-eyebrow{font-family:var(--mono);font-size:0.62rem;color:var(--gold);letter-spacing:2px;text-transform:uppercase;margin-bottom:0.8rem;}
+.hero h1{font-size:3rem;margin-bottom:0.8rem;}
+.hero p{font-size:0.95rem;color:var(--text2);max-width:600px;margin:0;}
+.hero-badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:1rem;}
+.ctrl-row{display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:1rem;}
+.cg{display:flex;flex-direction:column;gap:3px;}
+.cg label{font-family:var(--mono);font-size:0.62rem;color:var(--text3);text-transform:uppercase;letter-spacing:0.7px;}
+.cg select{background:var(--s3);color:var(--text);border:1px solid var(--border2);padding:5px 8px;border-radius:var(--r);font-family:var(--mono);font-size:0.75rem;cursor:pointer;}
+.cg input[type=range]{accent-color:var(--gold);width:130px;}
+.cv{font-family:var(--mono);font-size:0.75rem;color:var(--gold2);}
+.stats-row{display:flex;gap:2rem;margin-top:0.8rem;flex-wrap:wrap;}
+.stat-item{font-size:0.8rem;}
+.stat-item span:first-child{color:var(--text3);}
+.stat-val{font-family:var(--mono);margin-left:6px;}
+#payoff-wrap{background:var(--s2);border:1px solid var(--border);border-radius:var(--r2);padding:1.2rem;margin:1rem 0;}
+#vol-surface-wrap{background:var(--s2);border:1px solid var(--border);border-radius:var(--r2);padding:1.2rem;margin:1rem 0;}
+canvas{display:block;width:100%;}
+ol{padding-left:1.2rem;color:var(--text2);font-size:0.88rem;line-height:2.1;}
+ol li{margin-bottom:2px;}
+@media(max-width:900px){#sidebar{display:none;}#main{margin-left:0;}.page{padding:1.5rem;}.g2,.g3,.g4{grid-template-columns:1fr;}.greek-grid{grid-template-columns:repeat(3,1fr);}}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div class="hdr-logo">Options Desk <em>// Institutional Reference</em></div>
+  <div class="hdr-sep"></div>
+  <div id="nav-tabs">
+    <button class="ntab on" data-page="p-fund">Fundamentals</button>
+    <button class="ntab" data-page="p-greeks">Greeks &amp; Risk</button>
+    <button class="ntab" data-page="p-vol">Vol Surface</button>
+    <button class="ntab" data-page="p-models">Pricing Models</button>
+    <button class="ntab" data-page="p-strat">Strategies</button>
+    <button class="ntab" data-page="p-exotics">Exotics</button>
+    <button class="ntab" data-page="p-inst">Institutional</button>
+    <button class="ntab" data-page="p-desk">Desk Workflows</button>
+    <button class="ntab" data-page="p-reg">Regulatory</button>
+    <button class="ntab" data-page="p-lab">Payoff Lab</button>
+  </div>
+</header>
+<div id="shell">
+<aside id="sidebar"><div id="sb-content"></div></aside>
+<main id="main">
+<!-- FUNDAMENTALS -->
+<div class="page on" id="p-fund">
+<div class="hero">
+  <div class="hero-eyebrow">Institutional Options Reference — Advanced Level</div>
+  <h1>Pricing Theory &amp; Fundamentals</h1>
+  <p>Complete institutional-grade reference across Greeks, vol surfaces, exotic structures, desk workflows, and regulatory capital.</p>
+  <div class="hero-badges">
+    <span class="tag t-go">Black-Scholes</span><span class="tag t-te">Risk-Neutral Pricing</span>
+    <span class="tag t-bl">Put-Call Parity</span><span class="tag t-am">American Options</span>
+    <span class="tag t-pu">Monte Carlo / PDE</span>
+  </div>
+</div>
+
+<h2>Risk-Neutral Pricing Framework</h2>
+<p class="lead">An option price is the discounted expected payoff under the risk-neutral measure ℚ — a probability measure under which all assets grow at the risk-free rate. This is not the real-world measure; it is a mathematical construction that makes no-arbitrage pricing tractable.</p>
+<div class="f-block">
+  <div class="f-lbl">Fundamental Theorem of Asset Pricing</div>
+  <div class="f">$$V(S,t)=e^{-r(T-t)}\cdot\mathbb{E}^{\mathbb{Q}}\!\left[\mathrm{Payoff}(S_T)\mid\mathcal{F}_t\right]$$</div>
+  <div class="f">$$S_T=S\exp\!\left(\!\left(r-\tfrac{\sigma^2}{2}\right)T+\sigma\sqrt{T}\,Z\right),\quad Z\sim\mathcal{N}(0,1)\text{ under }\mathbb{Q}$$</div>
+</div>
+
+<h3>Black-Scholes PDE — Derivation Logic</h3>
+<p>Construct a delta-hedged portfolio Π = V − Δ·S. By Itô's lemma and the no-arbitrage condition dΠ = r·Π·dt:</p>
+<div class="f">$$\frac{\partial V}{\partial t}+\frac{1}{2}\sigma^2S^2\frac{\partial^2 V}{\partial S^2}+rS\frac{\partial V}{\partial S}-rV=0$$</div>
+<p>The three terms are: (1) theta — time value decay, (2) gamma term — convexity gain from holding the option, (3) interest cost of delta hedge. The gamma term is the source of the gamma-theta trade-off.</p>
+
+<h3>Closed-Form Solutions</h3>
+<div class="f-block">
+  <div class="f-lbl">Black-Scholes with Continuous Dividend Yield q</div>
+  <div class="f">$$C=S\,e^{-qT}\,\mathcal{N}(d_1)-K\,e^{-rT}\,\mathcal{N}(d_2)$$</div>
+  <div class="f">$$P=K\,e^{-rT}\,\mathcal{N}(-d_2)-S\,e^{-qT}\,\mathcal{N}(-d_1)$$</div>
+  <div class="f">$$d_1=\frac{\ln(S/K)+\left(r-q+\tfrac{\sigma^2}{2}\right)T}{\sigma\sqrt{T}},\qquad d_2=d_1-\sigma\sqrt{T}$$</div>
+</div>
+
+<h3>Put-Call Parity</h3>
+<div class="f">$$C-P=S\,e^{-qT}-K\,e^{-rT}\qquad(\text{European, continuous dividend }q)$$</div>
+<div class="f">$$C-P=S-\mathrm{PV}(\text{div})-K\,e^{-rT}\qquad(\text{discrete dividends})$$</div>
+<div class="box box-gold">
+  <div class="box-lbl">Box Spread Arbitrage</div>
+  <p>PCP violations imply a risk-free box spread profit. Buy synthetic forward at K1 (buy call, sell put), sell synthetic forward at K2 (K2 > K1). Net cost should = (K2−K1)·e^(−rT). Any deviation is an arb. Electronic MMs scan for this continuously; deviations are sub-cent on liquid strikes.</p>
+</div>
+
+<h3>Arbitrage Bounds</h3>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Bound</th><th>Call</th><th>Put</th><th>Rationale</th></tr></thead>
+  <tbody>
+    <tr><td>Lower (European)</td><td class="up">max(S·e^(−qT)−Ke^(−rT), 0)</td><td class="dn">max(Ke^(−rT)−S·e^(−qT), 0)</td><td>Arb via replication if violated</td></tr>
+    <tr><td>Upper</td><td>S·e^(−qT)</td><td>K·e^(−rT)</td><td>Call ≤ stock; put ≤ PV(strike)</td></tr>
+    <tr><td>American vs European</td><td>C_Am ≥ C_Eu</td><td>P_Am ≥ P_Eu</td><td>Early exercise has non-negative value</td></tr>
+  </tbody>
+</table></div>
+
+<h3>Early Exercise — American Options</h3>
+<p><strong>American calls on non-dividend-paying stocks:</strong> Never optimal to exercise early. Proof: C_Am ≥ S − K·e^(−rT) > S − K for r > 0. Time value > 0 always. On dividend-paying stocks: potentially optimal just before ex-dividend date.</p>
+<div class="box box-blue">
+  <div class="box-lbl">American Put Critical Boundary</div>
+  <p>Deep ITM American puts may be optimally exercised early. The critical spot S*(t) satisfies smooth-pasting: V(S*,t) = K − S* and ∂V/∂S|_{S*} = −1. No closed form — requires numerical methods. The boundary S*(t) rises from K·r/(r+σ²/2)·(T−t→0 limit) to S*(0) ≈ K·r/(r+q) at T→∞. Binomial trees, PDE solvers, or Least-Squares Monte Carlo (LSM) are the standard approaches.</p>
+</div>
+
+<h3>Binomial Tree (CRR)</h3>
+<div class="f">$$u=e^{\sigma\sqrt{\Delta t}},\quad d=e^{-\sigma\sqrt{\Delta t}},\quad p=\frac{e^{(r-q)\Delta t}-d}{u-d}$$</div>
+<p>Backward induction: V_node = max(intrinsic, e^(−rΔt)·[p·V_up + (1−p)·V_down]). As N→∞ steps, CRR price → BS price for Europeans. For Americans, the early-exercise check at each node is the key difference.</p>
+
+<h3>Monte Carlo — Variance Reduction Techniques</h3>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Technique</th><th>Method</th><th>Variance Reduction</th><th>When to Use</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Antithetic Variates</strong></td><td>Pair each path Z with −Z</td><td>~50% for symmetric payoffs</td><td>Always — near-zero cost</td></tr>
+    <tr><td><strong>Control Variate</strong></td><td>Use known analytic price to adjust</td><td>90%+ for near-vanilla payoffs</td><td>When analytic benchmark exists</td></tr>
+    <tr><td><strong>Importance Sampling</strong></td><td>Shift drift toward payoff region</td><td>Very large for OTM options</td><td>Pricing deep OTM / barrier options</td></tr>
+    <tr><td><strong>Stratified Sampling</strong></td><td>Divide [0,1] uniformly, invert CDF</td><td>~N^(2/d) improvement</td><td>Low dimension path spaces</td></tr>
+    <tr><td><strong>Quasi-MC (Sobol)</strong></td><td>Low-discrepancy sequences</td><td>O(log^d N/N) vs O(1/√N)</td><td>High-dimension, smooth payoffs</td></tr>
+  </tbody>
+</table></div>
+</div>
+
+<!-- GREEKS -->
+<div class="page" id="p-greeks">
+<h1>Greeks &amp; Book-Level Risk Management</h1>
+<p class="lead">Greeks are sensitivities of option value to market parameters. On an institutional desk they are managed in aggregate — the book's total delta, gamma, vega — not position by position. Interactions between Greeks define the true risk of a complex book.</p>
+
+<h2>First-Order Greeks</h2>
+<div class="greek-grid">
+  <div class="gc"><div class="gc-sym">Δ</div><div class="gc-name">Delta</div><div class="gc-def">∂V/∂S — equivalent share exposure. Call: (0,1); Put: (−1,0). The primary hedging instrument.</div></div>
+  <div class="gc"><div class="gc-sym">Γ</div><div class="gc-name">Gamma</div><div class="gc-def">∂²V/∂S² — curvature. Long options = long Γ. Peaks ATM, near expiry. Source of convexity benefit.</div></div>
+  <div class="gc"><div class="gc-sym">Θ</div><div class="gc-name">Theta</div><div class="gc-def">∂V/∂t — daily decay. Negative for buyers. Accelerates non-linearly in final 30 days ATM.</div></div>
+  <div class="gc"><div class="gc-sym">ν</div><div class="gc-name">Vega</div><div class="gc-def">∂V/∂σ — sensitivity per 1% IV change. Both calls/puts long vega when bought. Max for long-dated ATM.</div></div>
+  <div class="gc"><div class="gc-sym">ρ</div><div class="gc-name">Rho</div><div class="gc-def">∂V/∂r — rate sensitivity. Significant only for long-dated or deep ITM. Calls: positive; puts: negative.</div></div>
+</div>
+
+<h3>Closed-Form Greek Expressions (with continuous dividend q)</h3>
+<div class="f-block">
+  <div class="f">$$\Delta_{\mathrm{call}}=e^{-qT}\mathcal{N}(d_1),\qquad\Delta_{\mathrm{put}}=-e^{-qT}\mathcal{N}(-d_1)$$</div>
+  <div class="f">$$\Gamma=\frac{e^{-qT}\,\phi(d_1)}{S\,\sigma\sqrt{T}}\qquad(\text{same for calls and puts})$$</div>
+  <div class="f">$$\nu=S\,e^{-qT}\sqrt{T}\,\phi(d_1)\qquad(\text{divide by 100 for per 1\% IV move})$$</div>
+  <div class="f">$$\Theta_{\mathrm{call}}=-\frac{S\,\sigma\,e^{-qT}\phi(d_1)}{2\sqrt{T}}+qS\,e^{-qT}\mathcal{N}(d_1)-rK\,e^{-rT}\mathcal{N}(d_2)$$</div>
+  <div class="f">$$\text{where }\phi(x)=\frac{e^{-x^2/2}}{\sqrt{2\pi}}\text{ is the standard normal PDF}$$</div>
+</div>
+
+<h2>The Gamma-Theta Trade-off</h2>
+<p>From the BS PDE, for a delta-neutral book (ΔS term ≈ 0):</p>
+<div class="f">$$\Theta+\tfrac{1}{2}\sigma^2S^2\Gamma=rV\approx 0\quad(\text{short-dated ATM, low }r)$$</div>
+<div class="f">$$\therefore\quad\Theta_{\mathrm{daily}}\approx-\frac{\sigma^2S^2\Gamma}{2\times365}$$</div>
+<div class="box box-gold">
+  <div class="box-lbl">The Fundamental Trade-off on Every Desk</div>
+  <p>Long gamma costs theta. Short gamma earns theta. You cannot be long both on a delta-neutral book. Every vol strategy is a bet on whether <em>realised vol</em> (which determines gamma scalping P&L) will exceed <em>implied vol</em> (the theta you pay). This single question — RV vs IV — is the core of all vol trading.</p>
+</div>
+
+<h2>Second-Order Greeks — The Book-Level View</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Greek</th><th>Definition</th><th>BS Formula</th><th>Institutional Significance</th></tr></thead>
+  <tbody>
+    <tr><td><strong class="go">Vanna</strong></td><td>∂Δ/∂σ = ∂ν/∂S</td><td>−e^(−qT)·N'(d₁)·d₂/σ</td><td>Delta shifts when vol moves. Critical for skew hedging. Large in wing strikes; drives need for RR hedges.</td></tr>
+    <tr><td><strong class="go">Volga/Vomma</strong></td><td>∂ν/∂σ = ∂²V/∂σ²</td><td>ν·d₁·d₂/σ</td><td>Convexity of vol exposure. OTM options are long volga — they benefit from vol-of-vol. Key in vol regime shifts.</td></tr>
+    <tr><td><strong class="go">Charm</strong></td><td>∂Δ/∂t</td><td>−e^(−qT)·N'(d₁)·[2(r−q)T−d₂·σ√T]/(2Tσ√T)</td><td>Delta decays daily without spot moving. Drives overnight rehedging requirements; critical for 0DTE.</td></tr>
+    <tr><td><strong class="go">Speed</strong></td><td>∂Γ/∂S</td><td>−Γ·(1+d₁/(σ√T))/S</td><td>Gamma change with spot. Needed for large-move scenarios, near barriers. Negative for calls above strike.</td></tr>
+    <tr><td><strong class="go">Colour</strong></td><td>∂Γ/∂t</td><td>Involves d₁,d₂,T terms</td><td>Gamma change per day. Important for scheduling gamma hedges; accelerates near expiry.</td></tr>
+    <tr><td><strong class="go">Zomma</strong></td><td>∂Γ/∂σ</td><td>Γ·(d₁·d₂−1)/σ</td><td>Gamma changes with vol — a vol spike changes your delta hedging requirement even without spot moving.</td></tr>
+    <tr><td><strong class="go">Ultima</strong></td><td>∂³V/∂σ³</td><td>−ν·[d₁d₂(1−d₁d₂)+d₁²+d₂²]/σ²</td><td>Third-order vol sensitivity. Relevant for exotic vol products and stress testing of model risk.</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Vanna-Volga Pricing Method</h2>
+<p>VV extends BS by adding replication costs for vanna and volga risks using three market-observable instruments (ATM, 25Δ RR, 25Δ fly). Dominant in FX options for first-generation exotic pricing:</p>
+<div class="f-block">
+  <div class="f-lbl">Vanna-Volga Price Adjustment</div>
+  <div class="f">$$V_{\mathrm{VV}}=V_{\mathrm{BS}}+x_1\!\left(V_{\mathrm{mkt}}^{25\Delta P}-V_{\mathrm{BS}}^{25\Delta P}\right)+x_2\!\left(V_{\mathrm{mkt}}^{\mathrm{ATM}}-V_{\mathrm{BS}}^{\mathrm{ATM}}\right)+x_3\!\left(V_{\mathrm{mkt}}^{25\Delta C}-V_{\mathrm{BS}}^{25\Delta C}\right)$$</div>
+  <div class="f"><em style="font-size:0.85rem;color:var(--text3);">$x_1,x_2,x_3$ chosen to match the exotic\'s vanna and volga to the replicating portfolio of 3 vanilla instruments</em></div>
+</div>
+<div class="box box-blue">
+  <div class="box-lbl">When VV Breaks Down</div>
+  <p>VV is accurate for single-barrier options and touches on liquid FX pairs. It fails for: double barriers (the replication misses cross-barrier risks), long-dated exotics (higher-order skew dynamics dominate), and in extreme vol regimes where the three market pillars are themselves stale. For these, SLV or Heston+jumps is required.</p>
+</div>
+
+<h2>Pin Risk — A Critical Desk Hazard</h2>
+<div class="box box-red">
+  <div class="box-lbl">Pin Risk — What Happens at Expiry</div>
+  <p>As expiry approaches, the delta of an ATM option approaches a step function: 0 below strike, 1 above. Gamma spikes to near-infinity. A short 1M ATM call on a $100 stock: if the stock closes at $100.01, you are delivered a short on 1M shares of stock instantly. The hedge flips sign discontinuously. Market-makers manage this by: (1) trading out of at-risk positions in the final 2 hours, (2) monitoring real-time for strike crossing, (3) using Charm to project delta trajectory through the day, (4) communicating large open interest strikes to the execution desk for flow management. Large-notional open interest at round SPX strikes (5000, 5500) suppresses realised vol via <strong>dealer gamma pinning</strong> — as dealers who are net short gamma near those strikes delta-hedge both up and down moves, they systematically dampen price excursions.</p>
+</div>
+
+<h2>Book-Level Greek Limits &amp; Hedging</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Risk Factor</th><th>Metric</th><th>Typical Hard Limit</th><th>Primary Hedge</th><th>Secondary Hedge</th></tr></thead>
+  <tbody>
+    <tr><td>Delta</td><td>$ per 1% spot move</td><td>±$2M DV01 equiv.</td><td>Index futures / ETF</td><td>Single-stock for concentrated positions</td></tr>
+    <tr><td>Gamma</td><td>$ P&amp;L per 1% spot² move</td><td>±$500k per (1%)²</td><td>ATM straddles</td><td>Variance swaps for large rebalancing</td></tr>
+    <tr><td>Theta</td><td>$ daily decay</td><td>Structurally paired with Γ limit</td><td>Managed via gamma target</td><td>Reduce option notional</td></tr>
+    <tr><td>Vega</td><td>$ per 1 vol point</td><td>±$2M per vol pt</td><td>ATM straddles / variance swaps</td><td>Calendar spreads for term structure</td></tr>
+    <tr><td>Vanna</td><td>$ per 1 vol pt × 1% spot</td><td>±$500k</td><td>25Δ risk reversals</td><td>OTM put or call spreads</td></tr>
+    <tr><td>Volga</td><td>$ per (1 vol pt)²</td><td>±$300k</td><td>OTM strangles / butterflies</td><td>Vol-of-vol products</td></tr>
+  </tbody>
+</table></div>
+<div class="f">$$\Delta V\approx\underbrace{\Delta\cdot\Delta S}_{\text{delta}}+\underbrace{\tfrac{1}{2}\Gamma(\Delta S)^2}_{\text{gamma}}+\underbrace{\Theta\,\Delta t}_{\text{theta}}+\underbrace{\nu\,\Delta\sigma}_{\text{vega}}+\underbrace{\mathcal{V}_a\,\Delta S\,\Delta\sigma}_{\text{vanna}}+\underbrace{\tfrac{1}{2}\mathcal{V}_o(\Delta\sigma)^2}_{\text{volga}}+\varepsilon$$</div>
+<p>Any unexplained residual above desk threshold (typically $50k) triggers a model investigation. FRTB P&amp;L Attribution Test requires that the sum of Greek-attributed P&amp;L closely tracks actual P&amp;L — failure causes loss of IMA approval for the relevant desk.</p>
+</div>
+<!-- VOL SURFACE -->
+<div class="page" id="p-vol">
+<h1>Volatility Surface</h1>
+<p class="lead">The implied volatility surface encodes the market's joint probability distribution across all strikes and maturities. It captures skew, convexity, term structure, and tail risk premia. Managing the surface is the core activity of an options desk.</p>
+
+<h2>Equity Skew — Causes &amp; Metrics</h2>
+<div class="grid g3">
+  <div class="card"><div class="card-hd">Leverage Effect</div><p>As stock falls, debt/equity rises → higher financial risk → higher vol. Creates negative spot-vol correlation (ρ &lt; 0). Implies left skew: down moves are more volatile than up moves.</p></div>
+  <div class="card"><div class="card-hd">Demand Imbalance</div><p>Institutions systematically buy OTM puts for portfolio protection. Persistent excess demand inflates put premiums above log-normal predictions — structural skew premium.</p></div>
+  <div class="card"><div class="card-hd">Crash Risk Premium</div><p>Investors price a fat left tail — jumps, liquidity crises. The log-normal distribution underestimates left-tail events; OTM put IV compensates via a crash risk premium.</p></div>
+</div>
+
+<h3>Key Skew Metrics</h3>
+<div class="f-block">
+  <div class="f">$$25\Delta\text{ RR}=\sigma^{\mathrm{IV}}_{25\Delta P}-\sigma^{\mathrm{IV}}_{25\Delta C}\qquad(\text{negative for equities})$$</div>
+  <div class="f">$$25\Delta\text{ Fly}=\tfrac{1}{2}\left[\sigma^{\mathrm{IV}}_{25\Delta P}+\sigma^{\mathrm{IV}}_{25\Delta C}\right]-\sigma^{\mathrm{IV}}_{\mathrm{ATM}}$$</div>
+  <div class="f">$$\text{90-100 Skew}=\sigma^{\mathrm{IV}}(K{=}0.9F)-\sigma^{\mathrm{IV}}(K{=}F)\qquad(\approx3\text{–}6\text{ vpts})$$</div>
+  <div class="f">$$\text{Skew slope}=\left.\frac{\partial\,\sigma^{\mathrm{IV}}}{\partial K}\right|_{K=F}$$</div>
+</div>
+
+<h2>SABR Model (Hagan et al., 2002)</h2>
+<p>The industry standard for IR/FX smile interpolation. Forward F and vol σ follow correlated CEV-type processes:</p>
+<div class="f-block">
+  <div class="f">$$dF=\sigma F^\beta dW_1,\qquad d\sigma=\nu\sigma\,dW_2,\qquad dW_1\,dW_2=\rho\,dt$$</div>
+  <div class="f">$$\sigma_B(K,F)\approx\frac{\alpha\,z}{\chi(z)}\cdot\left[1+\mathcal{O}\!\left((1{-}\beta)^2,\rho,\nu\right)\right]$$</div>
+  <div class="f">$$z=\frac{\nu}{\alpha}(FK)^{\frac{1-\beta}{2}}\ln\frac{F}{K},\qquad\chi(z)=\ln\!\left[\frac{\sqrt{1-2\rho z+z^2}+z-\rho}{1-\rho}\right]$$</div>
+</div>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Parameter</th><th>Controls</th><th>Effect on Smile</th><th>Typical (Equity)</th></tr></thead>
+  <tbody>
+    <tr><td><strong>β ∈ [0,1]</strong></td><td>CEV backbone (elasticity)</td><td>β=0: normal vol; β=1: log-normal. Lower β→less forward skew</td><td>0.5 – 1.0</td></tr>
+    <tr><td><strong>α</strong></td><td>Vol level (scales σ₀)</td><td>Sets overall vol magnitude; calibrated to ATM</td><td>Solved from ATM</td></tr>
+    <tr><td><strong>ρ ∈ (−1,1)</strong></td><td>Spot-vol correlation (skew)</td><td>Negative ρ → left skew (equity). Primary skew driver.</td><td>−0.7 to −0.3</td></tr>
+    <tr><td><strong>ν</strong> (vol-of-vol)</td><td>Smile curvature / butterfly</td><td>Higher ν → more pronounced wings / smile</td><td>0.2 – 0.6</td></tr>
+  </tbody>
+</table></div>
+<div class="box box-gold">
+  <div class="box-lbl">SABR Failure Modes</div>
+  <p>SABR breaks down for very low strikes (negative densities under the Hagan approximation), near expiry (approximation error increases), and in interest rate environments with negative rates (requires shifted SABR: F → F + shift). The <strong>SABR-LV</strong> hybrid corrects for these by adding a local vol adjustment that matches the market smile exactly while SABR provides the backbone dynamics.</p>
+</div>
+
+<h2>SVI Parametrisation (Gatheral, 2004)</h2>
+<p>SVI parametrises total implied variance w(x) = σ²(x)·T as a function of log-moneyness x = ln(K/F):</p>
+<div class="f">$$w(x)=a+b\left\{\rho(x-m)+\sqrt{(x-m)^2+\sigma^2}\right\}$$</div>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Parameter</th><th>Meaning</th><th>Constraint</th></tr></thead>
+  <tbody>
+    <tr><td><strong>a</strong></td><td>Overall variance level (≈ ATM variance)</td><td>a + b·σ·√(1−ρ²) ≥ 0</td></tr>
+    <tr><td><strong>b ≥ 0</strong></td><td>Wing steepness / angle of asymptotes</td><td>b·(1+|ρ|) ≤ 4/T [Lee's moment formula bound]</td></tr>
+    <tr><td><strong>ρ ∈ (−1,1)</strong></td><td>Left-right asymmetry / skew rotation</td><td>Controls put vs call wing dominance</td></tr>
+    <tr><td><strong>m</strong></td><td>Smile centre translation</td><td>Unconstrained; often non-zero for forward skew</td></tr>
+    <tr><td><strong>σ &gt; 0</strong></td><td>ATM curvature (smile width)</td><td>Controls butterfly / convexity</td></tr>
+  </tbody>
+</table></div>
+<div class="box box-blue">
+  <div class="box-lbl">No-Arbitrage SVI (SSVI)</div>
+  <p>Calendar spread arbitrage: total variance must be non-decreasing in T at each strike. Butterfly arbitrage: ∂²C/∂K² ≥ 0 everywhere (no negative risk-neutral densities). <strong>Surface SVI (SSVI)</strong> jointly parametrises the full surface and is guaranteed arbitrage-free by construction — the gold standard for surface interpolation on a live desk.</p>
+</div>
+
+<h2>Local Volatility (Dupire, 1994)</h2>
+<p>Given a complete surface of European call prices C(K,T), Dupire's equation extracts the unique local vol function:</p>
+<div class="f">$$\sigma^2_{\mathrm{loc}}(K,T)=\frac{\dfrac{\partial C}{\partial T}+(r-q)K\dfrac{\partial C}{\partial K}+qC}{\dfrac{1}{2}K^2\dfrac{\partial^2C}{\partial K^2}}$$</div>
+<p>Local vol is the forward instantaneous vol conditional on the process reaching (K,T). It <strong>perfectly reprices all vanillas</strong> by construction. However, local vol predicts a <strong>forward smile that flattens</strong> — inconsistent with empirical forward smiles, causing mispricing of forward-starting options and cliquets. SLV addresses this.</p>
+
+<h2>Term Structure Dynamics</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Regime</th><th>Shape</th><th>Cause</th><th>Trade Implication</th></tr></thead>
+  <tbody>
+    <tr><td>Normal</td><td class="up">Contango (upward)</td><td>Long-term uncertainty &gt; short-term</td><td>Short front / long back (calendar)</td></tr>
+    <tr><td>Pre-Event</td><td class="am">Kinked / humped</td><td>Near-term event risk spike</td><td>Buy event expiry straddle, sell adjacent</td></tr>
+    <tr><td>Crisis</td><td class="dn">Backwardation (inverted)</td><td>Spot vol spike &gt; term</td><td>Sell front vol into spike, buy later</td></tr>
+    <tr><td>Post-Event</td><td class="te">Rapid contango restoration</td><td>Event vol crush</td><td>Short front ATM post-catalyst</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Vol Surface Arbitrage Conditions</h2>
+<div class="grid g3">
+  <div class="card"><div class="card-hd">No Butterfly Arbitrage</div><p>For fixed T: ∂²C/∂K² ≥ 0 everywhere. Equivalently, risk-neutral density q(S_T) = e^(rT)·∂²C/∂K² must be non-negative. Negative densities imply impossible probabilities.</p></div>
+  <div class="card"><div class="card-hd">No Calendar Spread Arb</div><p>For fixed K: total implied variance σ²(K,T)·T must be non-decreasing in T. Violated when fitting smiles expiry-by-expiry without a joint consistency check.</p></div>
+  <div class="card"><div class="card-hd">Lee's Moment Formula</div><p>Implied variance cannot grow faster than 2|x| as |x|→∞ (x=log-moneyness). This bounds how steep the wings can be — critical for OTM extrapolation beyond traded strikes.</p></div>
+</div>
+</div>
+
+<!-- PRICING MODELS -->
+<div class="page" id="p-models">
+<h1>Pricing Models Beyond Black-Scholes</h1>
+<p class="lead">BS assumes constant volatility — demonstrably false. Institutional desks use stochastic vol, local vol, and jump-diffusion models to correctly price and hedge across the full vol surface, particularly for exotics where model choice materially impacts price.</p>
+
+<h2>Heston Stochastic Volatility (1993)</h2>
+<div class="f-block">
+  <div class="f-lbl">Heston SDEs (Risk-Neutral Measure)</div>
+  <div class="f">$$dS=(r-q)S\,dt+\sqrt{v}\,S\,dW_1$$</div>
+  <div class="f">$$dv=\kappa(\theta-v)\,dt+\xi\sqrt{v}\,dW_2\qquad(\text{CIR mean-reverting variance})$$</div>
+  <div class="f">$$dW_1\,dW_2=\rho\,dt$$</div>
+  <div class="f">$$\text{Feller condition: }\;2\kappa\theta\geq\xi^2\qquad(\text{ensures }v_t>0)$$</div>
+</div>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Parameter</th><th>Meaning</th><th>Effect on Surface</th><th>Typical Equity</th></tr></thead>
+  <tbody>
+    <tr><td><strong>κ</strong></td><td>Mean-reversion speed of variance</td><td>Controls how fast smile flattens over term; term structure shape</td><td>1 – 5</td></tr>
+    <tr><td><strong>θ</strong></td><td>Long-run variance (√θ = long-run vol)</td><td>Level of long-dated ATM vol</td><td>0.04–0.09 (vol ~20–30%)</td></tr>
+    <tr><td><strong>ξ</strong> (vol-of-vol)</td><td>Variance of variance process</td><td>Controls smile curvature / wing height</td><td>0.3 – 0.8</td></tr>
+    <tr><td><strong>ρ</strong></td><td>Spot-vol correlation (primary skew)</td><td>Negative ρ → left skew; main skew driver</td><td>−0.8 to −0.4</td></tr>
+    <tr><td><strong>v₀</strong></td><td>Initial variance</td><td>Sets ATM vol: σ_ATM ≈ √v₀</td><td>Current ATM vol²</td></tr>
+  </tbody>
+</table></div>
+
+<h3>Heston Semi-Analytic Formula</h3>
+<div class="f-block">
+  <div class="f">$$C=S\,e^{-qT}P_1-K\,e^{-rT}P_2$$</div>
+  <div class="f">$$P_j=\frac{1}{2}+\frac{1}{\pi}\int_0^\infty\mathrm{Re}\!\left[\frac{e^{-iu\ln K}\,\varphi_j(u)}{iu}\right]du$$</div>
+  <div class="f">$$\varphi_j(u)=\exp\!\left\{A_j(T,u)+B_j(T,u)\,v_0+iu\ln F\right\}$$</div>
+</div>
+<p>The key advantage over other SV models: closed-form characteristic functions allow semi-analytic calibration via FFT. A full calibration (5 parameters) over ~50 market options takes &lt;1 second — essential for live desk use.</p>
+
+<div class="box box-gold">
+  <div class="box-lbl">Heston Calibration Pitfalls</div>
+  <p><strong>Multiple local minima</strong> in the loss function require global optimisation (differential evolution, simulated annealing) before refinement with local gradient methods. <strong>Parameter instability</strong>: κ and θ are often poorly identified jointly — regularisation toward prior day's parameters is standard. <strong>Feller violation</strong>: calibrated ξ often violates 2κθ ≥ ξ². In practice this means variance can touch zero; handle via absorption/reflection boundary in simulations.</p>
+</div>
+
+<h2>Stochastic Local Volatility (SLV) — Desk Standard for Exotics</h2>
+<p>SLV combines Dupire's local vol (perfect vanilla replication) with stochastic vol (realistic forward smile dynamics). The leverage function L(S,t) bridges the two:</p>
+<div class="f-block">
+  <div class="f">$$dS=(r-q)S\,dt+L(S,t)\sqrt{v}\,S\,dW_1$$</div>
+  <div class="f">$$dv=\kappa(1-v)\,dt+\xi\sqrt{v}\,dW_2,\qquad\mathrm{Corr}(dW_1,dW_2)=\rho$$</div>
+  <div class="f">$$L(S,t)=\frac{\sigma_{\mathrm{loc}}(S,t)}{\sqrt{\mathbb{E}^{\mathbb{Q}}[v_t\mid S_t=S]}}\qquad(\text{calibrated via Fokker-Planck})$$</div>
+</div>
+<p>The conditional expectation 𝔼^ℚ[v|S=S] is computed via a Monte Carlo particle method or a 2D PDE. The resulting L(S,t) function makes SLV exactly reprice all vanillas while the stochastic component gives realistic forward smile and vol-of-vol dynamics. <strong>This is the standard model for autocallables, barriers, and cliquets at major dealers.</strong></p>
+
+<h2>Jump-Diffusion Models</h2>
+<h3>Merton (1976)</h3>
+<div class="f">$$\frac{dS}{S}=(r-\lambda\bar{k})\,dt+\sigma\,dW+(J-1)\,dN,\quad J\sim\mathrm{LogN}(\mu_J,\sigma_J^2),\;dN\sim\mathrm{Poisson}(\lambda)$$</div>
+<div class="f">$$C_{\mathrm{Merton}}=\sum_{n=0}^{\infty}\frac{e^{-\lambda'T}(\lambda'T)^n}{n!}\,C_{\mathrm{BS}}(S,K,T,r_n,\sigma_n)$$</div>
+<div class="f">$$\lambda'=\lambda e^{\mu_J},\quad r_n=r-\lambda\bar{k}+\frac{n\mu_J}{T},\quad\sigma_n^2=\sigma^2+\frac{n\sigma_J^2}{T}$$</div>
+<p>The series converges rapidly (first 20 terms typically sufficient). Jumps generate fat tails and short-term skew that pure diffusion cannot produce — critical for accurately pricing short-dated options around events.</p>
+
+<h3>Bates Model (1996) — Heston + Jumps</h3>
+<p>Combines Heston's stochastic vol with Merton's log-normal jumps. Most comprehensive single-factor model. 8 free parameters; calibration requires robust global optimisation. Used when both the vol surface's skew/smile and tail events need accurate modelling.</p>
+
+<h2>Model Comparison — Institutional View</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Model</th><th>Vanilla Fit</th><th>Forward Smile</th><th>Path-Dep. Pricing</th><th>Calibration Speed</th><th>Best For</th></tr></thead>
+  <tbody>
+    <tr><td>Black-Scholes</td><td class="dn">Poor</td><td class="dn">Flat</td><td>Analytic</td><td class="up">Instant</td><td>Quick Greeks; hedging vanilla books</td></tr>
+    <tr><td>Local Vol (Dupire)</td><td class="up">Perfect</td><td class="dn">Flattens</td><td>MC / PDE</td><td class="te">Fast</td><td>Surface fitting; not for cliquets/fs options</td></tr>
+    <tr><td>Heston</td><td class="te">Good</td><td class="te">Realistic</td><td>MC (exotics)</td><td class="te">~1s (FFT)</td><td>Vanilla books; liquid exotics; calibration backbone</td></tr>
+    <tr><td>SABR</td><td class="up">Excellent</td><td class="te">Moderate</td><td>Approximation</td><td class="up">Instant</td><td>IR/FX vanilla hedging; rate smile interpolation</td></tr>
+    <tr><td>SLV (Heston-LV)</td><td class="up">Perfect</td><td class="up">Realistic</td><td>MC / PDE</td><td class="dn">Minutes</td><td>Autocallables, barriers, cliquets — industry standard</td></tr>
+    <tr><td>Bates</td><td class="up">Excellent</td><td class="up">Best</td><td>MC</td><td class="dn">Hours</td><td>Tail-sensitive exotics; model risk benchmarking</td></tr>
+  </tbody>
+</table></div>
+</div>
+
+<!-- STRATEGIES -->
+<div class="page" id="p-strat">
+<h1>Advanced Options Strategies</h1>
+<p class="lead">Every strategy encodes a simultaneous view on direction, realised vol, implied vol, skew, and term structure. Institutional selection criteria include capital efficiency, vol carry, skew extraction, and regulatory footprint.</p>
+
+<h2>Vol Carry — The Variance Risk Premium</h2>
+<div class="box box-gold">
+  <div class="box-lbl">Variance Risk Premium (VRP)</div>
+  <p>Historically (SPX 1990–2023), 1-month ATM implied vol has exceeded subsequent realised vol by ~3–5 vol points on average. This premium compensates vol sellers for bearing tail risk. Short vol strategies monetise VRP systematically but incur severe left-tail drawdowns: 2008 (VIX→80%), 2020 (VIX→85%), 2018 vol spike. Position sizing must assume periodic factor-of-3 IV spikes.</p>
+</div>
+
+<h3>Delta-Hedged P&amp;L Formula</h3>
+<div class="f">$$\mathrm{P\&L}=\tfrac{1}{2}\,\Gamma S^2\!\left(\sigma^2_{\mathrm{RV}}-\sigma^2_{\mathrm{IV}}\right)\Delta t$$</div>
+<div class="f">$$\mathrm{Total\;P\&L}=\frac{1}{2}\int_0^T\Gamma(S_t,t)\,S_t^2\!\left(\sigma^2_{\mathrm{RV}}-\sigma^2_{\mathrm{IV}}\right)dt$$</div>
+<p>The path-dependency is critical: you can be right on average IV vs RV but lose money if large moves happen while you have low gamma (e.g., deep OTM), and quiet periods happen while you have high gamma (near expiry ATM).</p>
+
+<h2>Skew Trading Strategies</h2>
+<h3>Risk Reversal — Pure Skew Exposure</h3>
+<div class="f">$$\text{Long }25\Delta\text{ Call}+\text{Short }25\Delta\text{ Put}\qquad(\text{bullish RR: buy cheap call, sell expensive put})$$</div>
+<div class="f"><span style="font-size:0.85rem;color:var(--text2);">P&amp;L driven by: (1) realised skew vs implied skew and (2) delta P&amp;L from spot moves</span></div>
+<div class="box box-teal">
+  <div class="box-lbl">Institutional RR Use Cases</div>
+  <p>FX desks use RRs to hedge currency exposure zero-cost. Equity desks use short RRs (sell call, buy put) as a cheap hedge when skew is rich — the sold call premium reduces put cost. Long RRs (buy call, sell put) express a view that put skew is too expensive and the market will rally. Vanna management is critical for large RR books — as spot moves, the delta of each wing changes significantly.</p>
+</div>
+
+<h3>Dispersion Trade</h3>
+<div class="f">Short: Index variance swap (notional V_idx)
+Long: Component variance swaps (each notional wᵢ²·V_idx·σᵢ/σ_idx, vega-weighted)</div>
+<div class="f">$$\mathrm{P\&L}\approx V_{\mathrm{idx}}\cdot\sigma^2_{\mathrm{idx}}\cdot\left(\rho_{\mathrm{implied}}-\rho_{\mathrm{realised}}\right)$$</div>
+<p>The correlation risk premium averages ~10–15 correlation points (ρ_implied 0.50 vs ρ_realised 0.35 for SPX historically). Implementing with variance swaps is cleanest — pure vol exposure, no delta management. Implementation with straddles introduces delta noise. Crisis regimes spike realised correlation above implied (stocks crash together), destroying the trade.</p>
+
+<h2>Calendar Spread — Forward Vol Trade</h2>
+<div class="f">$$\text{Sell }T_1\text{ ATM Straddle,}\quad\text{Buy }T_2\text{ ATM Straddle}\quad(T_2>T_1)$$</div>
+<div class="f">$$\sigma^2_{\mathrm{fwd}}(T_2-T_1)=\sigma^2_{T_2}T_2-\sigma^2_{T_1}T_1$$</div>
+<p>The calendar spread is a bet on forward vol: it profits if realised vol from T₁ to T₂ is less than the forward vol implied at inception. The near-term leg earns more theta; the far-term leg has more vega. Net vega is positive (long far-term vol). Net theta is negative (short near-term theta). In backwardated term structures (pre-event), sell the event expiry, buy the next — exploit the hump.</p>
+
+<h2>Ratio Structures</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Structure</th><th>Legs</th><th>View</th><th>Key Risk</th><th>Typical Use</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Ratio Call Spread (1×2)</strong></td><td>Buy 1 Call K1, Sell 2 Calls K2</td><td>Moderate rally to K2, not beyond</td><td>Naked call above K2 if unhedged</td><td>Fund a bull spread at zero cost by over-selling K2</td></tr>
+    <tr><td><strong>Call Backspread (1×2)</strong></td><td>Sell 1 Call K1, Buy 2 Calls K2</td><td>Large rally or large sell-off</td><td>Loss zone between K1 and K2</td><td>Long tail risk cheaply; long convexity</td></tr>
+    <tr><td><strong>Put Backspread (1×2)</strong></td><td>Sell 1 Put K1, Buy 2 Puts K2</td><td>Large decline or large rally</td><td>Loss zone between K1 and K2</td><td>Leveraged tail hedge; partially self-financing</td></tr>
+    <tr><td><strong>Christmas Tree (Call)</strong></td><td>Buy K1, Sell K2, Sell K3 calls</td><td>Moderate rally to K2–K3 zone</td><td>Short two calls above K3 (need wing hedge)</td><td>Lower-cost alternative to 3-strike condor</td></tr>
+    <tr><td><strong>Ladder (Put)</strong></td><td>Buy K1 put, Sell K2, Sell K3 puts</td><td>Moderate decline, limited crash</td><td>Naked put below K3</td><td>Cheap downside protection; not suitable for tail hedge</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Forward Starting Options &amp; Cliquets</h2>
+<p>Forward starting options have their strike set at T₁ as a % of S_{T₁}, expiring at T₂. Their price depends on the <em>forward smile</em> at T₁ — a quantity local vol models systematically misprice (they flatten the forward smile). SLV or Heston is required.</p>
+<div class="f">$$\text{Cliquet}=\sum_n\max\!\left(r_n+\text{floor},\;0\right),\quad r_n=\frac{S_{T_n}}{S_{T_{n-1}}}-1$$</div>
+<div class="f">$$r_n=\frac{S_{T_n}}{S_{T_{n-1}}}-1\qquad(\text{periodic return})$$</div>
+<p>Cliquets are expensive to manufacture because: (1) they are short forward vol (benefit if forward smile flattens), (2) each reset option is a separate forward-starting structure requiring separate vol management, (3) the local floor creates a long-vega exposure per period that accumulates. The desk is structurally short the forward vol surface — a position that requires careful monitoring vs the SLV model's forward smile predictions.</p>
+</div>
+
+<!-- EXOTICS -->
+<div class="page" id="p-exotics">
+<h1>Exotic Options</h1>
+<p class="lead">Exotic options serve specific institutional hedging needs. Their prices are model-sensitive — pricing errors translate directly into hedging errors. Every exotic position requires a model risk reserve and a replication strategy for unwinding.</p>
+
+<h2>Barrier Options</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Type</th><th>Knock-Out / In Condition</th><th>Premium vs Vanilla</th><th>Key Hedging Challenge</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Down-and-Out Call</strong></td><td>Cancelled if S ever touches H &lt; K</td><td class="up">Cheaper (may be knocked out)</td><td>Barrier delta spike as S→H; hedge flips sign</td></tr>
+    <tr><td><strong>Down-and-In Call</strong></td><td>Activates only if S touches H</td><td>DO + DI = Vanilla (put-call parity for barriers)</td><td>Zero delta away from barrier; gamma explosion near H</td></tr>
+    <tr><td><strong>Up-and-Out Call</strong></td><td>Cancelled if S rises to H &gt; K</td><td class="up">Much cheaper; barrier above current</td><td>Negative delta near H — option value falls as S rises</td></tr>
+    <tr><td><strong>Reverse Barrier</strong></td><td>Barrier on the in-the-money side</td><td class="dn">More expensive than vanilla</td><td>Extreme barrier risk; negative vega near barrier</td></tr>
+    <tr><td><strong>Double Barrier</strong></td><td>Knocked out if S touches either H_L or H_U</td><td class="up">Significantly cheaper</td><td>Two barrier risks; series solution required</td></tr>
+    <tr><td><strong>Partial Barrier</strong></td><td>Barrier only active during [T₁,T₂] ⊂ [0,T]</td><td>Between vanilla and full-barrier</td><td>Forward vol risk during barrier window</td></tr>
+  </tbody>
+</table></div>
+
+<h3>Barrier Pricing — Closed Form (BS, Single Barrier)</h3>
+<div class="f">$$C_{\mathrm{DO}}=C(S,K)-\!\left(\frac{H}{S}\right)^{2\lambda}\!C\!\left(\frac{H^2}{S},K\right),\quad\lambda=\frac{r-q}{\sigma^2}+\frac{1}{2}$$</div>
+<div class="f">$$C_{\mathrm{DI}}=C_{\mathrm{vanilla}}-C_{\mathrm{DO}}\qquad(\text{barrier put-call parity})$$</div>
+<div class="f">$$H_{\mathrm{eff}}=H\cdot e^{\pm\beta\sigma\sqrt{\Delta t}},\quad\beta\approx0.5826\quad(\text{Broadie-Glasserman-Kou})$$</div>
+
+<div class="box box-red">
+  <div class="box-lbl">Barrier Risk — The Hedging Nightmare</div>
+  <p>As S approaches a knock-out barrier, delta becomes extreme and can flip sign (up-and-out call: delta → −∞ as S→H from below). Gamma spikes to negative values. The dealer's hedge must flip from long to short delta as the barrier is crossed — creating large potential trading losses if the barrier is grazed and re-crossed. Market-makers: (1) apply a barrier shift inward (conservative pricing), (2) buy digital option as proxy hedge for the discontinuity, (3) use spread hedging — a tight call spread around H replicates the barrier payoff. In practice, large notional barrier options are partially hedged with vanilla options plus an active delta overlay.</p>
+</div>
+
+<h2>Digital / Binary Options</h2>
+<div class="grid g2">
+  <div class="card">
+    <div class="card-hd">Cash-or-Nothing Call</div>
+    <div class="card-sub">Pays $1 if S_T &gt; K, else $0</div>
+    <p>BS: e^(−rT)·N(d₂). Delta = e^(−rT)·N'(d₂)/(S·σ·√T) — spikes as S→K near expiry. Delta hedging becomes infeasible. Dealers replicate with a call spread: [Buy (K−ε) call, Sell (K+ε) call] / (2ε). The spread width ε trades off replication accuracy vs transaction cost.</p>
+  </div>
+  <div class="card">
+    <div class="card-hd">One-Touch</div>
+    <div class="card-sub">Pays $1 if S touches H at any time before T</div>
+    <p>Under BS: P = (H/S)^(α+λ)·N(−y) + (H/S)^(α−λ)·N(−y+2λσ√T) where y = ln(H/S)/(σ√T) + λσ√T, λ = √(α²+2r/σ²), α = (μ−σ²/2)/σ². Skew-sensitive: the real-world probability of touching H is higher than the risk-neutral price for an OTM barrier when skew is steep.</p>
+  </div>
+  <div class="card">
+    <div class="card-hd">Double-No-Touch (DNT)</div>
+    <div class="card-sub">Pays if spot stays in range [L,H] throughout</div>
+    <p>Core FX structured product. The dealer who sells a DNT to a client is short both a lower one-touch and an upper one-touch. This creates a short-vega, short-skew, short-term-structure position. The dealer must dynamically hedge as spot moves toward either barrier.</p>
+  </div>
+  <div class="card">
+    <div class="card-hd">Asset-or-Nothing Call</div>
+    <div class="card-sub">Pays S_T if S_T &gt; K, else $0</div>
+    <p>BS: S·e^(−qT)·N(d₁). Note: Vanilla Call = Asset-or-Nothing − K·Cash-or-Nothing. These are the two terms in the BS formula. Asset-or-nothing has a higher delta than cash-or-nothing — it grows with spot even when ITM.</p>
+  </div>
+</div>
+
+<h2>Asian (Average Rate) Options</h2>
+<div class="f">$$\text{Average Price Call: }\max\!\left(\bar{S}-K,\;0\right),\quad\bar{S}=\frac{1}{n}\sum_i S_{t_i}$$</div>
+<div class="f">$$\text{Average Strike Call: }\max\!\left(S_T-\bar{S},\;0\right)$$</div>
+<div class="f">$$\sigma_{\mathrm{avg}}\approx\frac{\sigma}{\sqrt{3}}\qquad(\text{arithmetic average, large }n\text{; Turnbull-Wakeman})$$</div>
+<div class="box box-teal">
+  <div class="box-lbl">Asian Options — Why Institutions Use Them</div>
+  <p>Averaging reduces exposure to spot manipulation at expiry (single fixing risk) and naturally matches cashflow timing — a company converting FX revenues daily over a quarter wants protection on the average rate, not the rate at one specific date. Asian options are ~50–70% cheaper than vanilla options with the same strike/maturity (less volatility exposure). Geometric Asian options have closed-form BS solutions; arithmetic Asians require Monte Carlo or the Turnbull-Wakeman/Levy approximations.</p>
+</div>
+
+<h2>Lookback Options</h2>
+<div class="f">$$\text{Floating Lookback Call: }\max\!\left(S_T-\min_{0\le t\le T}S_t,\;0\right)$$</div>
+<div class="f">$$\text{Fixed Lookback Call: }\max\!\left(\max_{0\le t\le T}S_t-K,\;0\right)$$</div>
+<div class="f">$$C_{\mathrm{LB}}=S\mathcal{N}(a_1)-S_{\min}e^{-rT}\mathcal{N}(a_2)+\frac{S\sigma^2}{2r}\left[e^{-rT}\mathcal{N}(-a_2)-\!\left(\frac{S_{\min}}{S}\right)^{\!\frac{2r}{\sigma^2}}\!\mathcal{N}(-a_3)\right]$$</div>
+<p>Lookbacks are very expensive — typically 2–3× vanilla option cost. Used in "no-regret" structured products guaranteeing clients the best possible entry. Delta is complex: the maximum or minimum is path-dependent, causing delta to depend on the path history, not just current spot.</p>
+
+<h2>Variance &amp; Volatility Swaps</h2>
+<div class="f-block">
+  <div class="f-lbl">Variance Swap</div>
+  <div class="f">$$\text{Payoff}=N_{\mathrm{var}}\times\!\left(\sigma^2_{\mathrm{RV}}-K_{\mathrm{var}}\right)$$</div>
+  <div class="f">$$\sigma^2_{\mathrm{RV}}=\frac{252}{N}\sum_{i=1}^{N}\ln^2\!\left(\frac{S_i}{S_{i-1}}\right)$$</div>
+  <div class="f">$$K_{\mathrm{var}}=\frac{2}{T}\!\left[\int_0^F\frac{P(K)}{K^2}dK+\int_F^\infty\frac{C(K)}{K^2}dK\right]$$</div>
+</div>
+<p>The log-contract replication is model-free — a static strip of options spanning all strikes (weighted by 1/K²) replicates the variance payoff. In practice, finite strikes impose a truncation error. Key risks: <strong>gap risk</strong> (jumps add more to realised variance than diffusion predicts) and <strong>discrete monitoring</strong> bias. Jump-adjusted variance swaps explicitly separate diffusion and jump variance components.</p>
+
+<div class="f-block">
+  <div class="f-lbl">Volatility Swap vs Variance Swap</div>
+  <div class="f">$$\text{Vol Swap Payoff}=N_{\mathrm{vol}}\times\!\left(\sigma_{\mathrm{RV}}-K_{\mathrm{vol}}\right)$$</div>
+  <div class="f">$$K_{\mathrm{vol}}=\sqrt{K_{\mathrm{var}}}\cdot\left[1-\frac{\mathrm{Var}(\sigma^2)}{8K^2_{\mathrm{var}}}+\cdots\right]$$</div>
+  <div class="f">$$K_{\mathrm{vol}}<\sqrt{K_{\mathrm{var}}}\quad\text{always (Jensen: concavity of }\sqrt{\cdot}\text{)}$$</div>
+</div>
+<p>Vol swaps are model-dependent (no static replication) and require dynamic hedging. Dealers charge a convexity adjustment (the vol-of-vol premium) that increases with the vol-of-vol in the model. Variance swaps are preferred by desks because their static replication hedge is model-free — you always know exactly what you need to hold.</p>
+
+<h2>Autocallable Structures</h2>
+<div class="f-block">
+  <div class="f-lbl">Generic Autocall Term Sheet</div>
+  <div class="f"><div style="text-align:left;font-family:var(--mono);font-size:0.78rem;line-height:1.9;color:var(--text2);">
+At each observation date $t_n$:<br>
+&nbsp;&nbsp;&nbsp;If $S_{t_n}\geq	ext{trigger}	imes S_0$: &nbsp;<strong style="color:var(--green)">Redeem at par + $n	imes$ coupon</strong><br>
+At maturity $T$ (if not called):<br>
+&nbsp;&nbsp;&nbsp;If $S_T&lt;	ext{barrier}	imes S_0$: &nbsp;<strong style="color:var(--red)">Pay $S_T/S_0	imes 100\%$</strong> (knock-in put loss)<br>
+&nbsp;&nbsp;&nbsp;Else: &nbsp;<strong style="color:var(--green)">Return 100% principal</strong>
+</div></div>
+</div>
+<div class="box box-gold">
+  <div class="box-lbl">Autocall Dealer Hedge — The Structural Skew Driver</div>
+  <p>A dealer who sells an autocall to a client is: (1) <strong>short a strip of digital calls</strong> at each observation date (the autocall triggers), (2) <strong>short a down-and-in put</strong> (the barrier loss). Hedge: buy vanilla calls (for the digital strip) and sell OTM puts (to hedge the DI put). This creates a massive <strong>structural short skew</strong> for the dealer — if markets sell off, the barrier gets closer, the dealer is forced to buy more OTM puts to hedge, pushing put skew higher. This feedback loop is a key structural driver of persistent equity put skew globally. The $400B+ notional autocall market in Asia and Europe represents a continuous structural bid for equity vol via this hedging demand.</p>
+</div>
+</div>
+<!-- INSTITUTIONAL -->
+<div class="page" id="p-inst">
+<h1>Institutional Applications</h1>
+<p class="lead">Institutions use options for five core purposes: hedging, yield enhancement, relative value, structured product manufacture, and regulatory capital optimisation. Each demands a different options architecture, risk framework, and operational workflow.</p>
+
+<h2>Portfolio Hedging — Full Taxonomy</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Hedge Type</th><th>Structure</th><th>Cost</th><th>Optimal Regime</th><th>Pitfall</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Put Buying</strong></td><td>OTM index puts (SPX, SX5E)</td><td class="dn">High — persistent vol premium drag</td><td>Low VIX (&lt;15): puts cheap</td><td>Drag of ~1–2% p.a. in quiet markets</td></tr>
+    <tr><td><strong>Put Spread</strong></td><td>Long put K1, short put K2</td><td class="te">Moderate</td><td>Medium vol; tail not expected at extreme</td><td>No protection below K2</td></tr>
+    <tr><td><strong>Collar</strong></td><td>Long stock + long OTM put + short OTM call</td><td class="up">Near zero (self-financing)</td><td>Any regime</td><td>Caps upside; call-away risk</td></tr>
+    <tr><td><strong>VIX Calls</strong></td><td>Long OTM VIX calls</td><td class="dn">Very high; convexity costs</td><td>VIX &lt;15 (cheapest)</td><td>VIX ≠ perfect inverse of SPX; basis risk</td></tr>
+    <tr><td><strong>Variance Swap</strong></td><td>Long variance swap</td><td>Model spread + gap risk premium</td><td>When IV fairly priced vs IV floor</td><td>Jump gap risk; discrete monitoring arb</td></tr>
+    <tr><td><strong>Tail Risk Fund</strong></td><td>OTM puts + 1-touch + variance</td><td class="dn">Very high carry (~3–5% p.a.)</td><td>Crisis monetisation</td><td>Years of negative carry before payout</td></tr>
+    <tr><td><strong>CPPI Overlay</strong></td><td>Dynamic delta hedge of embedded floor</td><td>Gap risk premium</td><td>Moderate vol regimes</td><td>Gap events bypass the floor — black swan exposure</td></tr>
+  </tbody>
+</table></div>
+
+<h3>Optimal Hedge Ratio — Beta-Adjusted</h3>
+<div class="f">$$N_{\mathrm{puts}}=\frac{\text{Portfolio Value}\times\beta_p}{\text{Index Level}\times\text{Multiplier}\times|\Delta_{\mathrm{put}}|}$$</div>
+<div class="f">$$\text{Example: }N=\frac{500\text{M}\times1.15}{5{,}000\times100\times0.30}=383\text{ SPX put contracts}$$</div>
+<div class="box box-blue">
+  <div class="box-lbl">Delta Hedge vs Vega Hedge — The Choice</div>
+  <p>A delta hedge matches the dollar sensitivity of the portfolio to spot moves at today's delta. A <strong>vega hedge</strong> additionally accounts for the fact that in a drawdown, vol will spike — so a delta-only hedge underhedges (the put delta increases as spot falls and vol spikes). Sophisticated desks run a combined delta-vega hedge: the vega layer uses additional longer-dated options or variance swaps to capture the vol spike profit that partially offsets equity losses even before the put goes deep ITM.</p>
+</div>
+
+<h2>Yield Enhancement Programmes</h2>
+<h3>Covered Call Overlay — Operational Detail</h3>
+<div class="box box-gold">
+  <div class="box-lbl">Systematic Covered Call — $10B Equity Fund</div>
+  <p>Monthly cycle: (1) On day 1 post-expiry, sell 1-month calls at 2–3% OTM on index equivalent of all equity positions (~$10B notional). Target premium: 0.4–0.6%/month = ~5–7% annualised. (2) Use single-name options where cost basis reduction is desired (Section 1256 tax treatment for index options). (3) If spot rises above the strike, manage roll: close the current call at a loss, roll to next month at a higher strike, accepting reduced income vs opportunity cost. (4) Track net premium collected vs call-away losses (delta above the strike that was not captured). (5) Attribution: separate premium income (structural) from opportunity cost (regime-dependent). Historically: outperforms in flat/down markets; underperforms by 3–8% in strong bull markets.</p>
+</div>
+
+<h3>Cash-Secured Put Writing — Entry Strategy</h3>
+<p>An institution targeting a stock at $90 (currently $100) sells 1-month puts at K=$95 for $3 premium instead of placing a limit order. Outcomes: (1) Stock stays above $95 → keep $3 premium, repeat. (2) Stock falls below $95, put assigned → buy stock at effective cost $92 (= $95 − $3). Better than a $90 limit order both on execution certainty and income generation. This is the core of the CBOE PutWrite Index (PUT) strategy, which has matched SPX total returns with lower drawdowns historically.</p>
+
+<h3>CBOE PutWrite Index — Historical Performance Context</h3>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Metric</th><th>PUT Index</th><th>SPX (Buy-and-Hold)</th><th>BXM (Covered Call)</th></tr></thead>
+  <tbody>
+    <tr><td>Annualised Return (1986–2023)</td><td class="up">~9.8%</td><td class="te">~10.4%</td><td class="te">~9.5%</td></tr>
+    <tr><td>Annualised Vol</td><td class="up">~10.5%</td><td class="dn">~15.2%</td><td class="te">~11.8%</td></tr>
+    <tr><td>Sharpe Ratio</td><td class="up">~0.70</td><td class="te">~0.53</td><td class="te">~0.62</td></tr>
+    <tr><td>Max Drawdown (2008–09)</td><td class="te">~−30%</td><td class="dn">~−51%</td><td class="te">~−35%</td></tr>
+    <tr><td>Source of Return</td><td>Variance risk premium + equity beta</td><td>Equity risk premium</td><td>Equity beta + reduced upside</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Dispersion Trading — Full Implementation</h2>
+<div class="f-block">
+  <div class="f-lbl">Vega-Weighted Dispersion Construction (Variance Swap Implementation)</div>
+  <div class="f">$$\text{Short: Index var swap, vega notional }V_{\text{idx}}$$</div>
+  <div class="f">$$\text{Long: component var swaps, notional }V_i=w_i\tfrac{\sigma_i}{\sigma_{\text{idx}}}V_{\text{idx}}$$</div>
+  <div class="f">$$\text{Net vega}\approx 0\text{ at inception (vega-neutral)}$$</div>
+  <div class="f">$$\mathrm{P\&L}\approx V_{\text{idx}}\cdot\sigma^2_{\text{idx}}\cdot\left(\rho_{\text{implied}}-\rho_{\text{realised}}\right)$$</div>
+</div>
+<div class="box box-teal">
+  <div class="box-lbl">Dispersion — Risk Management</div>
+  <p>Number of component swaps needed: typically top 50–100 SPX components by weight (captures ~70% of index variance). Rebalance monthly with index reconstitution. Key risks: (1) <strong>Correlation spike</strong> — 2008, 2020: realised correlation spiked to 0.85+, far above implied ~0.55 (devastating for the trade), (2) <strong>Single-name jump risk</strong> — one component with a 30%+ move creates outsized realised var on that leg, (3) <strong>Liquidity</strong> — single-stock var swaps are illiquid beyond top 30 names; use straddles as a proxy with attendant delta risk.</p>
+</div>
+
+<h2>Structured Products — Dealer Risk Management</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Product</th><th>Client Pays / Receives</th><th>Embedded Options (Dealer Short)</th><th>Dealer Hedging</th><th>Key Desk Risk</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Capital Protected Note</strong></td><td>Pays par; receives par + call participation</td><td>Short ATM call (must fund from bond spread)</td><td>Buy vanilla call from market</td><td>Long vega; funding cost risk</td></tr>
+    <tr><td><strong>Autocallable</strong></td><td>Receives enhanced coupon; risks barrier loss</td><td>Short DI put + short digital calls</td><td>Buy puts + sell OTM calls dynamically</td><td>Short skew; barrier gamma; correlation (multi-asset)</td></tr>
+    <tr><td><strong>Reverse Convertible</strong></td><td>Receives high coupon; risks stock delivery</td><td>Short ATM put (investor effectively sells put)</td><td>Buy vanilla put, delta-hedge</td><td>Long put (managed); concentrated single-name risk</td></tr>
+    <tr><td><strong>Worst-of Basket</strong></td><td>Receives enhanced yield; exposed to worst performer</td><td>Short WO put: payoff = min(Sᵢ/Sᵢ₀)</td><td>Long cross-gamma; short correlation</td><td>Short correlation; cross-gamma surge in stress</td></tr>
+    <tr><td><strong>Range Accrual</strong></td><td>Coupon accrues on days spot is in range</td><td>Short strip of daily digital options</td><td>Dynamically hedge barrier crossing risk daily</td><td>Short gamma near range boundaries every day</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Options Overlay — Operational Framework</h2>
+<div class="grid g2">
+  <div class="card"><div class="card-hd">Mandate Definition</div><p>Specify: allowed instruments (listed/OTC), expiry range (typically 1–3 months), moneyness band (0–5% OTM), max vega and delta relative to AUM, approved underlyings (index only vs single-name), cleared vs bilateral. ISDA/CSA required for OTC.</p></div>
+  <div class="card"><div class="card-hd">Execution Protocol</div><p>Systematic execution: auction at 3pm EST for SPX (CBOE). Single large prints vs VWAP over 30-min window. For single-name: work via agency broker to avoid information leakage. Electronic RFQ for smaller sizes; voice for &gt;$5M vega.</p></div>
+  <div class="card"><div class="card-hd">Roll Management</div><p>Close expiring positions 1–2 days before expiry to avoid pin risk and assignment. Roll to next cycle on fixed schedule (typically 1st or 3rd Thursday). Track net premium collected + call-away opportunity cost + put assignment cost vs intrinsic.</p></div>
+  <div class="card"><div class="card-hd">Performance Attribution</div><p>Report separately: (1) premium income captured, (2) delta P&amp;L (assignment/call-away), (3) vega P&amp;L (IV changes during holding period), (4) net contribution vs benchmark. Monthly attribution to investment committee.</p></div>
+</div>
+</div>
+
+<!-- DESK WORKFLOWS -->
+<div class="page" id="p-desk">
+<h1>Real Desk Workflows</h1>
+<p class="lead">The daily mechanics of running an institutional options book: hedging cadence, P&amp;L decomposition, model calibration, risk limit monitoring, market-making, and stress analysis. These workflows define the operational edge of a professional desk.</p>
+
+<h2>Daily P&amp;L Decomposition</h2>
+<div class="f-block">
+  <div class="f-lbl">Full Taylor Expansion P&amp;L Attribution</div>
+  <div class="f">$$\Delta V\approx\Delta\!\cdot\!\Delta S+\tfrac{1}{2}\Gamma(\Delta S)^2+\Theta\Delta t+\nu\Delta\sigma+\mathcal{V}_a\Delta S\Delta\sigma+\tfrac{1}{2}\mathcal{V}_o(\Delta\sigma)^2+\rho\Delta r+\varepsilon$$</div>
+  <div class="f"><span style="font-size:0.75rem;color:var(--text3);font-style:italic;">delta &nbsp;·&nbsp; gamma &nbsp;·&nbsp; theta &nbsp;·&nbsp; vega &nbsp;·&nbsp; vanna &nbsp;·&nbsp; volga &nbsp;·&nbsp; rho &nbsp;·&nbsp; residual</span></div>
+</div>
+<div class="box box-gold">
+  <div class="box-lbl">Example P&amp;L Flash — Volatile SPX Day (SPX −2%, VIX +4 pts)</div>
+  <p><strong>Delta P&amp;L:</strong> +$1.4M (net short delta from prior hedge) | <strong>Gamma P&amp;L:</strong> +$920k (long gamma on large move) | <strong>Theta:</strong> −$115k (daily decay) | <strong>Vega P&amp;L:</strong> +$2.1M (long net vega; vol spike) | <strong>Vanna P&amp;L:</strong> −$420k (delta shifted adversely as vol spiked — long calls lost delta, increasing short delta gap) | <strong>Volga P&amp;L:</strong> +$180k (long OTM wings benefited from vol-of-vol) | <strong>Rho:</strong> −$12k (negligible) | <strong>Residual:</strong> +$65k. <strong>Net: +$4.12M.</strong> Residual within $100k tolerance — no model investigation triggered.</p>
+</div>
+
+<h2>Vol Surface Calibration — Intraday Workflow</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Time (EST)</th><th>Action</th><th>Details</th></tr></thead>
+  <tbody>
+    <tr><td><strong>07:30</strong></td><td>Data collection</td><td>Pull all listed option NBBO; compute mid-market IV per strike/expiry. Flag anomalies: IV &lt;0, bid-offer &gt;5 vol pts, stale prints. Discard illiquid strikes (OI &lt;100, spread &gt;10 pts).</td></tr>
+    <tr><td><strong>08:00</strong></td><td>Surface fit</td><td>Run SVI/SSVI calibration across all expiries jointly. Enforce no-butterfly, no-calendar arb. Compare to prior day's surface — flag moves &gt;2 vol pts anywhere.</td></tr>
+    <tr><td><strong>08:30</strong></td><td>Model recalibration</td><td>Recalibrate SLV leverage function to new surface (Fokker-Planck). Reprice entire exotic book. Generate new Greek report. Delta hedge requirements calculated.</td></tr>
+    <tr><td><strong>09:30</strong></td><td>Open hedge</td><td>Execute opening delta hedge via futures (ES, NQ). Target: book delta within ±$500k of zero. Large vega changes from overnight repricing reviewed vs limits.</td></tr>
+    <tr><td><strong>09:30–15:30</strong></td><td>Intraday</td><td>Monitor delta continuously. Rehedge on ±$500k delta threshold breach. Track vega/vanna vs limits. Flag barrier proximity (&lt;3% from any large notional barrier).</td></tr>
+    <tr><td><strong>14:45</strong></td><td>Pre-MOC</td><td>Assess MOC delta imbalance. Pre-position 30–50% of required delta adjustment to avoid MOC slippage. Monitor live order flow for imbalance signals.</td></tr>
+    <tr><td><strong>15:00</strong></td><td>MOC hedge</td><td>Execute remaining delta via MOC futures order. Captures closing auction price — cleanest hedge for daily P&amp;L purposes.</td></tr>
+    <tr><td><strong>16:30</strong></td><td>EOD P&amp;L flash</td><td>Full Greek decomposition vs prior day. Residual &gt;$100k → model investigation. Limit breach → senior risk escalation.</td></tr>
+    <tr><td><strong>17:00</strong></td><td>Risk limit review</td><td>All Greek limits. Concentration (single name, single expiry). Counterparty credit. Margin utilisation (SPAN, SIMM). Regulatory capital (RWA vs limit).</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Gamma Scalping — Step-by-Step Mechanics</h2>
+<ol>
+  <li>Open position: Buy ATM SPX straddle. IV = 18%. Total premium = $14.50/share. Immediately delta-hedge → sell ES futures equivalent (Δ_call + Δ_put ≈ 0 for ATM straddle).</li>
+  <li>Spot rises 0.5% → call delta increases from 0.50 to 0.54; book now long Δ = 0.04 per share. Sell 4 ES delta to rehedge. Lock in ~½·Γ·(ΔS)².</li>
+  <li>Spot falls back 0.5% → delta falls back. Buy 4 ES. Lock in another gamma scalp.</li>
+  <li>Repeat each oscillation. Each round-trip ΔS oscillation of size δS generates: ½·Γ·S²·(δS/S)² = ½·Γ·(δS)² per share.</li>
+  <li>Cumulative scalping P&amp;L over T days vs theta paid: breakeven requires RV &gt; IV.</li>
+  <li>Track daily: cumulative scalping P&amp;L vs cumulative theta cost. If RV persistently below IV, consider closing the straddle early.</li>
+</ol>
+<div class="f">$$\frac{1}{n}\sum_i\!\left(\frac{\Delta S_i}{S}\right)^{\!2}>\frac{\sigma^2_{\mathrm{IV}}}{252}\qquad(\text{daily RV must exceed daily IV})$$</div>
+<div class="f">$$\text{Gamma scalp per oscillation}=\tfrac{1}{2}\,\Gamma S^2\!\left(\frac{\Delta S}{S}\right)^{\!2}$$</div>
+<div class="f">$$\Theta_{\mathrm{daily}}=\frac{\Gamma S^2\sigma^2_{\mathrm{IV}}}{2\times252}$$</div>
+
+<h3>Optimal Rehedge Frequency</h3>
+<div class="f">$$\Delta t^*\approx\frac{(\text{bid-offer})^2}{\Gamma^2 S^2\sigma^2}\qquad(\text{Leland-Whalley-Wilmott})$$</div>
+<p>More frequent hedging: lower path risk but higher transaction costs. The desk typically uses a <strong>delta threshold rule</strong> (rehedge when |Δ_book| exceeds $500k or 0.05 delta) rather than fixed time intervals. This concentrates rehedging in high-gamma environments (near strikes, near expiry) where it matters most, and reduces unnecessary trading costs when the book is far OTM.</p>
+
+<h2>Market Making — Bid-Offer &amp; Inventory Management</h2>
+<div class="f">$$\text{Edge per trade}=\tfrac{1}{2}\times\text{bid-offer spread}$$</div>
+<div class="f">$$\sigma_{\text{spread}}=\frac{\text{bid-offer}(\$)}{\nu_{\text{option}}}\qquad(\text{typically }0.2\text{–}1.0\text{ vol pts for liquid strikes})$$</div>
+
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Inventory State</th><th>Resulting Book Risk</th><th>Market Maker Response</th></tr></thead>
+  <tbody>
+    <tr><td>Net short options (sold to buyers)</td><td>Short gamma, short vega; lose on large moves</td><td>Skew quotes: widen offer (buy side) to attract sellers; tighten bid to buy options back</td></tr>
+    <tr><td>Net long options (bought from sellers)</td><td>Long gamma, long vega; earn on large moves</td><td>Skew quotes: widen bid (sell side) to attract buyers; tighten offer to sell options</td></tr>
+    <tr><td>Concentrated at one strike/expiry</td><td>Pin risk, gamma concentration near expiry</td><td>Widen markets for that specific option; hedge with adjacent strikes; reduce size</td></tr>
+    <tr><td>Large barrier position</td><td>Barrier delta/gamma explosion risk</td><td>Buy vanilla options around the barrier as a static hedge; monitor in real time</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Stress Testing &amp; Scenario Analysis</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Scenario</th><th>Spot Move</th><th>Vol Change</th><th>Primary Book Impact</th><th>Management Action</th></tr></thead>
+  <tbody>
+    <tr><td>Flash Crash (2010-type)</td><td class="dn">−10% in 30 min</td><td class="dn">+25 vol pts</td><td>Short gamma books hit; barriers triggered; vanna losses surge</td><td>Pre-position stops; reduce short gamma notional pre-event</td></tr>
+    <tr><td>Vol Spike (no spot move)</td><td>Flat</td><td class="dn">+20 vol pts</td><td>Short vega/volga books; long vega books profit</td><td>Buy back vol; OTM strangles benefit most (volga)</td></tr>
+    <tr><td>Slow Grind Up + Vol Crush</td><td class="up">+1–2%/week</td><td class="up">−8 vol pts</td><td>Short call books squeezed; vol sellers benefit</td><td>Roll calls up; take profits on short vol</td></tr>
+    <tr><td>Index Pin at Strike</td><td>At K ± 0.1%</td><td>Vol crush</td><td>Extreme charm/colour; short ATM books in peril at close</td><td>Buy back ATM, roll to next expiry from T−2</td></tr>
+    <tr><td>Correlation Spike (Crisis)</td><td class="dn">−5%</td><td class="dn">+15 vol pts</td><td>Dispersion trade: short index wins but long single-stock vol also spikes</td><td>Reduce single-stock legs; hedge correlation via CDX or VIX</td></tr>
+    <tr><td>Yield Curve Shock (+100bps)</td><td class="dn">−3%</td><td class="am">+5 vol pts</td><td>Rho exposure surfaces on long-dated; put skew widens</td><td>Interest rate delta hedge via bond futures</td></tr>
+  </tbody>
+</table></div>
+</div>
+
+<!-- REGULATORY -->
+<div class="page" id="p-reg">
+<h1>Regulatory &amp; Margining Framework</h1>
+<p class="lead">Post-GFC regulation transformed options trading: FRTB governs market risk capital for banks, UMR mandates initial margin for OTC options, EMIR/Dodd-Frank require clearing and reporting. Capital treatment directly impacts which strategies are viable.</p>
+
+<h2>FRTB — Fundamental Review of the Trading Book</h2>
+<h3>Standardised Approach (SA) — Sensitivity-Based Method</h3>
+<p>Capital charges are computed from prescribed sensitivities. For options, three components:</p>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Component</th><th>Risk Factor</th><th>Options Greek</th><th>Prescribed Stress</th><th>Aggregation</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Delta charge</strong></td><td>Underlying spot/forward</td><td>Δ (delta)</td><td>Equity: ±55% (large cap); ±70% (small cap)</td><td>Bucket correlation matrices</td></tr>
+    <tr><td><strong>Vega charge</strong></td><td>Implied vol surface</td><td>ν (vega)</td><td>±55% relative change in IV</td><td>Maturity-bucketed vega sensitivities</td></tr>
+    <tr><td><strong>Curvature charge</strong></td><td>Spot (nonlinear)</td><td>Γ (gamma) — full reprice</td><td>Full re-valuation under ±stress scenarios</td><td>Floor at zero (curvature can only increase capital)</td></tr>
+  </tbody>
+</table></div>
+<div class="f">$$\mathrm{CVR}_i=\max\!\left(0,\,-\left[V(S+\delta_i)-V(S)-\Delta_i\cdot\delta_i\right]\right)$$</div>
+<div class="f">$$K_{\mathrm{curv}}=\sqrt{\sum_i\mathrm{CVR}_i^2+\sum_{i\neq j}\rho_{ij}\,\mathrm{CVR}_i\,\mathrm{CVR}_j}$$</div>
+<div class="box box-red">
+  <div class="box-lbl">Why Curvature Charge Targets Short Gamma</div>
+  <p>The curvature charge is specifically designed to capture the non-linearity risk of options — i.e., gamma. For a delta-hedged short option position, the first-order delta term is zero (hedged) but the curvature (gamma) term is negative. The max(0, −curvature) formula means <strong>only losses from non-linearity attract capital — gains do not reduce it</strong>. Short gamma positions (option sellers) attract large curvature charges. Long gamma positions generate zero curvature capital. This creates a systematic capital advantage for buying options vs selling them on a bank desk — partially explaining the persistent demand for defined-risk structures.</p>
+</div>
+
+<h3>Internal Models Approach (IMA)</h3>
+<div class="f-block">
+  <div class="f-lbl">FRTB IMA Capital Formula</div>
+  <div class="f">$$K_{\mathrm{IMA}}=\max\!\left(\mathrm{IMCC}_{t-1},\;m_c\cdot\overline{\mathrm{IMCC}}_{60}\right)+\mathrm{SES}+\mathrm{DRC}+\mathrm{RRAO}$$</div>
+  <div class="f"><span style="font-size:0.82rem;color:var(--text2);">$\mathrm{IMCC}$ = Internal Model Capital Charge &nbsp;(ES at 97.5%, 10-day horizon, stressed period)</span></div>
+  <div class="f"><span style="font-size:0.82rem;color:var(--text2);">$\mathrm{SES}$ = Stressed Expected Shortfall (non-modellable risk factors)</span></div>
+  <div class="f"><span style="font-size:0.82rem;color:var(--text2);">$\mathrm{DRC}$ = Default Risk Charge &nbsp;&nbsp; $\mathrm{RRAO}$ = Residual Risk Add-On</span></div>
+  <div class="f"><span style="font-size:0.82rem;color:var(--text2);">$m_c$ = multiplier (1.5 base, max 2.0 with backtesting add-ons)</span></div>
+  
+</div>
+
+<h3>Residual Risk Add-On (RRAO) for Exotics</h3>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Exotic Feature</th><th>RRAO Rate</th><th>Risk Captured</th></tr></thead>
+  <tbody>
+    <tr><td>Gap risk (barriers, autocalls, digital triggers)</td><td class="dn">0.1% × gross notional</td><td>Discontinuous payoff at barrier — model uncertainty</td></tr>
+    <tr><td>Correlation risk (basket, worst-of, spread options)</td><td class="dn">0.1% × gross notional</td><td>Multi-asset correlation sensitivity not in sensitivity model</td></tr>
+    <tr><td>Behavioural risk (callable bonds, prepayment)</td><td class="am">0.1% × gross notional</td><td>Exercise/prepayment model uncertainty</td></tr>
+    <tr><td>Path-dependent (Asians, cliquets, lookbacks)</td><td class="am">0.1% × gross notional</td><td>Forward vol, forward skew risk not in standard Greek measures</td></tr>
+    <tr><td>Non-linear commodity/energy</td><td class="dn">1.0% × gross notional</td><td>Seasonal, storage, transport optionality</td></tr>
+  </tbody>
+</table></div>
+
+<h2>UMR — Uncleared Margin Rules (Phase 6)</h2>
+<p>Bilateral OTC options above the €50M AANA threshold require two-way initial margin (IM) under UMR. Two calculation methods:</p>
+
+<h3>SIMM (ISDA Standard Initial Margin Model)</h3>
+<div class="f-block">
+  <div class="f-lbl">SIMM — Risk Class Aggregation</div>
+  <div class="f">$$\mathrm{IM}=\sqrt{\sum_{c,c^{\prime}}\rho_{c,c^{\prime}}\,\mathrm{IM}_c\,\mathrm{IM}_{c^{\prime}}}$$</div>
+  <div class="f">$$\mathrm{IM}_{\mathrm{equity}}=\sqrt{\sum_{i,j}\rho_{ij}\,WS_i\,WS_j+\sum_{b\neq b^{\prime}}\gamma_{bb^{\prime}}S_b S_{b^{\prime}}}$$</div>
+  <div class="f">$$WS_i=RW_i\times|\text{sensitivity}_i|$$</div>
+</div>
+<p>Optionality enters SIMM via three sensitivity types: (1) Delta sensitivities — standard delta × spot, (2) Vega sensitivities — vega × σ (weighted by vol-of-vol risk weights), (3) Curvature sensitivities — gamma-based re-pricing. High-vega or high-gamma portfolios attract significantly more SIMM IM. Netting across offsetting positions is allowed within the same risk class — the key reason complex books are managed as a portfolio, not position-by-position.</p>
+
+<h3>SPAN Margining (Exchange-Listed)</h3>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Scenario</th><th>Spot Change</th><th>Vol Change</th><th>Weight</th></tr></thead>
+  <tbody>
+    <tr><td>1–4: Small moves</td><td>0, ±⅓ range</td><td>Up / Down</td><td>100%</td></tr>
+    <tr><td>5–8: Medium moves</td><td>±⅔ range, ±1 range</td><td>Up / Down</td><td>100%</td></tr>
+    <tr><td>9–12: Large moves</td><td>±1⅓ range, ±2 range</td><td>Up / Down</td><td>100%</td></tr>
+    <tr><td>13–14: Extreme scenarios</td><td>±3 range</td><td>Up / Down</td><td>35%</td></tr>
+    <tr><td>15–16: Extreme opposite</td><td>±3 range</td><td>Opposite</td><td>35%</td></tr>
+  </tbody>
+</table></div>
+<p>SPAN margin = worst loss across scenarios 1–12 + max(35% × extreme scenarios 13–16). <strong>Inter-commodity credits</strong> reduce margin for correlated products (e.g., SPX options + ES futures: full offset allowed). <strong>Portfolio margining</strong> (Reg T amendment) replaces SPAN with risk-based IM for approved accounts — significantly lower for hedged options books.</p>
+
+<h2>Capital Optimisation Strategies</h2>
+<div class="grid g2">
+  <div class="card"><div class="card-hd">Defined-Risk Structure Preference</div><p>Under FRTB SA, long wing positions (spreads vs naked) cap curvature charge. An iron condor has a bounded curvature charge (max loss is known); a naked strangle has an uncapped curvature charge. Banks systematically prefer spread structures — same directional/vol view, lower RWA.</p></div>
+  <div class="card"><div class="card-hd">Netting &amp; Offsetting</div><p>Aggregate delta/vega across positions before sensitivity charges. Opposite-delta books net to near-zero delta capital even if gross notional is large. Within SIMM, netting applies within risk classes — critical for options books with many offsetting legs.</p></div>
+  <div class="card"><div class="card-hd">CCP Clearing Benefits</div><p>Cleared OTC options (via LCH, CME Clearing) replace bilateral SIMM IM with CCP SPAN/PRISMA IM — typically lower for hedged books. Eliminates counterparty credit risk RWA entirely. Required for standardised OTC options under Dodd-Frank/EMIR above clearing thresholds.</p></div>
+  <div class="card"><div class="card-hd">FRTB P&amp;L Attribution Test</div><p>IMA approval requires passing daily: correlation between hypothetical P&amp;L (Greek-based) and actual P&amp;L &gt;0.80, and ratio within bounds. Failure causes desk to revert to higher-capital SA approach. Options desks invest heavily in Greek infrastructure to pass this test consistently.</p></div>
+</div>
+
+<h2>Reporting Obligations</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Regulation</th><th>Jurisdiction</th><th>Key Requirements for Options Desks</th></tr></thead>
+  <tbody>
+    <tr><td><strong>EMIR / UK EMIR</strong></td><td>EU / UK</td><td>Trade reporting to TR within T+1; bilateral margin exchange; clearing obligation for standardised OTC; position limits</td></tr>
+    <tr><td><strong>Dodd-Frank / CFTC</strong></td><td>US</td><td>SDR reporting (DTCC/Bloomberg); SEF trading for certain OTC options; major swap participant registration above de minimis</td></tr>
+    <tr><td><strong>MiFID II / MiFIR</strong></td><td>EU</td><td>Transaction reporting via ARM; best execution (RTS 27/28); position limits on commodity derivatives; systematic internaliser obligations above thresholds</td></tr>
+    <tr><td><strong>FRTB Capital</strong></td><td>Global (Basel 3.1)</td><td>Daily P&amp;L attribution test; backtesting of internal models; NMRF identification; RRAO calculation; public disclosure (Pillar 3)</td></tr>
+    <tr><td><strong>SEC Rule 15c3-3</strong></td><td>US broker-dealers</td><td>Customer protection: options customer assets must be segregated; net capital requirements for options market-making</td></tr>
+  </tbody>
+</table></div>
+</div>
+<!-- PAYOFF LAB -->
+<div class="page" id="p-lab">
+<h1>Payoff Laboratory</h1>
+<p class="lead">Interactive payoff diagrams with live BS Greeks. Adjust parameters in real time. The vol surface visualiser shows how SABR parameters deform the smile.</p>
+
+<div id="payoff-wrap">
+  <div class="ctrl-row">
+    <div class="cg">
+      <label>Strategy</label>
+      <select id="pStrat">
+        <option value="long_call">Long Call</option>
+        <option value="long_put">Long Put</option>
+        <option value="short_call">Short Call</option>
+        <option value="short_put">Short Put</option>
+        <option value="bull_call">Bull Call Spread</option>
+        <option value="bear_put">Bear Put Spread</option>
+        <option value="bull_put">Bull Put Spread (Credit)</option>
+        <option value="long_straddle">Long Straddle</option>
+        <option value="short_straddle">Short Straddle</option>
+        <option value="long_strangle">Long Strangle</option>
+        <option value="short_strangle">Short Strangle</option>
+        <option value="iron_condor">Iron Condor</option>
+        <option value="butterfly">Long Butterfly</option>
+        <option value="risk_reversal">Risk Reversal (Long)</option>
+        <option value="covered_call">Covered Call</option>
+        <option value="collar">Collar</option>
+        <option value="ratio_call">Ratio Call Spread 1×2</option>
+        <option value="backspread">Call Backspread 1×2</option>
+        <option value="calendar">Calendar Spread (proxy)</option>
+        <option value="diag">Diagonal Spread</option>
+      </select>
+    </div>
+    <div class="cg">
+      <label>Spot / K1 &nbsp;<span class="cv" id="cv-k1">100</span></label>
+      <input type="range" id="rK1" min="70" max="130" value="100" step="1">
+    </div>
+    <div class="cg">
+      <label>K2 &nbsp;<span class="cv" id="cv-k2">110</span></label>
+      <input type="range" id="rK2" min="75" max="145" value="110" step="1">
+    </div>
+    <div class="cg">
+      <label>Premium <span class="cv" id="cv-pm">5</span></label>
+      <input type="range" id="rPm" min="0.5" max="25" value="5" step="0.5">
+    </div>
+    <div class="cg">
+      <label>IV % <span class="cv" id="cv-iv">20</span></label>
+      <input type="range" id="rIV" min="5" max="80" value="20" step="1">
+    </div>
+    <div class="cg">
+      <label>T (days) <span class="cv" id="cv-T">30</span></label>
+      <input type="range" id="rT" min="1" max="252" value="30" step="1">
+    </div>
+  </div>
+  <canvas id="pChart" height="300"></canvas>
+  <div class="stats-row">
+    <div class="stat-item"><span>Max Gain:</span><span class="stat-val up" id="sg">—</span></div>
+    <div class="stat-item"><span>Max Loss:</span><span class="stat-val dn" id="sl">—</span></div>
+    <div class="stat-item"><span>Breakeven:</span><span class="stat-val go" id="sbe">—</span></div>
+    <div class="stat-item"><span>Net Premium:</span><span class="stat-val te" id="snp">—</span></div>
+    <div class="stat-item"><span>Bias:</span><span class="stat-val" id="sbias" style="color:#9aa3bc">—</span></div>
+  </div>
+  <div style="margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--border);">
+    <div style="font-family:var(--mono);font-size:0.6rem;color:var(--text3);letter-spacing:1px;text-transform:uppercase;margin-bottom:0.6rem;">Live BS Greeks at K1, current T and IV</div>
+    <div class="greek-grid">
+      <div class="gc"><div class="gc-sym" style="font-size:1.3rem;" id="gk-delta">—</div><div class="gc-name">Δ Delta</div></div>
+      <div class="gc"><div class="gc-sym" style="font-size:1.3rem;" id="gk-gamma">—</div><div class="gc-name">Γ Gamma</div></div>
+      <div class="gc"><div class="gc-sym" style="font-size:1.3rem;" id="gk-theta">—</div><div class="gc-name">Θ per day</div></div>
+      <div class="gc"><div class="gc-sym" style="font-size:1.3rem;" id="gk-vega">—</div><div class="gc-name">ν Vega/1%</div></div>
+      <div class="gc"><div class="gc-sym" style="font-size:1.3rem;" id="gk-gt">—</div><div class="gc-name">Γ/Θ Ratio</div></div>
+    </div>
+  </div>
+</div>
+
+<h2>Vol Surface Visualiser</h2>
+<p>Adjust ATM vol, skew, and smile convexity to see how they deform the implied vol surface across strikes and maturities. Each line is one expiry.</p>
+<div id="vol-surface-wrap">
+  <div class="ctrl-row">
+    <div class="cg"><label>ATM Vol % <span class="cv" id="cv-atm">20</span></label><input type="range" id="rATM" min="5" max="60" value="20" step="1"></div>
+    <div class="cg"><label>Skew (25Δ RR) <span class="cv" id="cv-skew">-4</span></label><input type="range" id="rSkew" min="-12" max="2" value="-4" step="0.5"></div>
+    <div class="cg"><label>Convexity (Fly) <span class="cv" id="cv-conv">2</span></label><input type="range" id="rConv" min="0" max="10" value="2" step="0.25"></div>
+    <div class="cg"><label>Term Slope <span class="cv" id="cv-term">1.5</span></label><input type="range" id="rTerm" min="-2" max="5" value="1.5" step="0.25"></div>
+  </div>
+  <canvas id="vsChart" height="260"></canvas>
+  <div style="margin-top:0.6rem;font-size:0.75rem;color:var(--text3);">Each line = one expiry: <span style="color:#c8a84b">■</span> 7d &nbsp;<span style="color:#e89a3c">■</span> 14d &nbsp;<span style="color:#e05555">■</span> 30d &nbsp;<span style="color:#9b7fe8">■</span> 60d &nbsp;<span style="color:#5a9cf5">■</span> 90d &nbsp;<span style="color:#2ec4a9">■</span> 180d &nbsp;<span style="color:#3ec98a">■</span> 252d</div>
+</div>
+
+<h2>Strategy Quick-Reference</h2>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Strategy</th><th>Payoff (at expiry)</th><th>Max Gain</th><th>Max Loss</th><th>Breakeven(s)</th><th>Vol Bias</th></tr></thead>
+  <tbody>
+    <tr><td>Long Call</td><td>max(S−K,0) − C</td><td class="up">Unlimited</td><td class="dn">−C</td><td>K + C</td><td class="up">Long</td></tr>
+    <tr><td>Long Put</td><td>max(K−S,0) − P</td><td class="up">K − P</td><td class="dn">−P</td><td>K − P</td><td class="up">Long</td></tr>
+    <tr><td>Short Call</td><td>C − max(S−K,0)</td><td class="te">+C</td><td class="dn">Unlimited</td><td>K + C</td><td class="dn">Short</td></tr>
+    <tr><td>Short Put</td><td>P − max(K−S,0)</td><td class="te">+P</td><td class="dn">−(K−P)</td><td>K − P</td><td class="dn">Short</td></tr>
+    <tr><td>Bull Call Spread</td><td>min(max(S−K1,0),K2−K1)−Debit</td><td class="up">K2−K1−Debit</td><td class="dn">−Debit</td><td>K1 + Debit</td><td class="nu">Neutral</td></tr>
+    <tr><td>Long Straddle</td><td>|S−K| − 2C</td><td class="up">Unlimited</td><td class="dn">−2C</td><td>K±2C</td><td class="up">Long</td></tr>
+    <tr><td>Short Straddle</td><td>2C − |S−K|</td><td class="te">+2C</td><td class="dn">Unlimited</td><td>K±2C</td><td class="dn">Short</td></tr>
+    <tr><td>Iron Condor</td><td>Credit − spread losses</td><td class="te">Net credit</td><td class="dn">Spread−Credit</td><td>Inner ± Credit</td><td class="dn">Short</td></tr>
+    <tr><td>Long Butterfly</td><td>max(S−K1,0)−2max(S−Km,0)+max(S−K2,0)−Debit</td><td class="up">Km−K1−Debit</td><td class="dn">−Debit</td><td>K1+Debit, K2−Debit</td><td class="dn">Short</td></tr>
+    <tr><td>Risk Reversal</td><td>Long call + short put (net Δ)</td><td class="up">Unlimited (call)</td><td class="dn">Put downside</td><td>~Net zero</td><td class="nu">Skew</td></tr>
+    <tr><td>Covered Call</td><td>ΔS + C − max(S−K,0)</td><td class="te">K−S₀+C</td><td class="dn">−S₀+C</td><td>S₀−C</td><td class="dn">Short (call)</td></tr>
+    <tr><td>Collar</td><td>ΔS + put − call</td><td class="te">K_call−S₀</td><td class="dn">S₀−K_put</td><td>S₀ ± small adj.</td><td class="nu">Neutral</td></tr>
+    <tr><td>Ratio Call 1×2</td><td>Call(K1) − 2·Call(K2)</td><td class="te">K2−K1+credit</td><td class="dn">Unlimited (K2+)</td><td>Two BEs</td><td class="dn">Short upper</td></tr>
+    <tr><td>Backspread 1×2</td><td>2·Call(K2) − Call(K1)</td><td class="up">Unlimited</td><td class="dn">K2−K1−debit</td><td>Two BEs</td><td class="up">Long</td></tr>
+    <tr><td>Calendar Spread</td><td>Far-term premium − near-term decay</td><td class="te">Forward vol carry</td><td class="dn">−Net debit</td><td>Near K</td><td class="up">Long term vol</td></tr>
+  </tbody>
+</table></div>
+</div>
+</main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+// ─── NAV ───
+const tabs = document.querySelectorAll('.ntab');
+const allPages = document.querySelectorAll('.page');
+const sbData = {
+  'p-fund':   ['Risk-Neutral Framework','BS PDE','Closed-Form Prices','Put-Call Parity','Arbitrage Bounds','Early Exercise','Binomial Tree','Monte Carlo'],
+  'p-greeks': ['First-Order Greeks','Greek Formulae','Gamma-Theta Trade-off','Second-Order Greeks','Vanna-Volga Method','Pin Risk','Book Greek Limits'],
+  'p-vol':    ['Equity Skew Causes','Skew Metrics','SABR Model','SVI Parametrisation','Local Vol (Dupire)','Term Structure','Arbitrage Conditions'],
+  'p-models': ['Heston SV','Heston Formula','Calibration Pitfalls','SLV — Desk Standard','Jump Diffusion','Bates Model','Model Comparison'],
+  'p-strat':  ['Variance Risk Premium','Delta-Hedged P&L','Skew Trading','Risk Reversal','Dispersion Trade','Calendar Spread','Ratio Structures','Cliquets'],
+  'p-exotics':['Barrier Options','Barrier Pricing','Barrier Risk','Digitals / Binary','Asian Options','Lookback Options','Variance Swaps','Vol vs Var Swaps','Autocallables'],
+  'p-inst':   ['Hedge Taxonomy','Beta-Adjusted Hedge','Yield Enhancement','CBOE PutWrite','Dispersion Impl.','Structured Products','Overlay Framework'],
+  'p-desk':   ['P&L Decomposition','Vol Surface Calibration','Gamma Scalping','Rehedge Frequency','Market Making','Stress Testing'],
+  'p-reg':    ['FRTB SA / SBM','Curvature Charge','FRTB IMA','RRAO','SIMM / UMR','SPAN Margining','Capital Optimisation','Reporting'],
+  'p-lab':    ['Payoff Diagram','Live Greeks','Vol Surface','Quick Reference'],
+};
+
+function buildSidebar(pid) {
+  const items = sbData[pid] || [];
+  document.getElementById('sb-content').innerHTML =
+    '<div class="sb-hd">Contents</div>' +
+    items.map(i => `<span class="sb-item">${i}</span>`).join('');
+}
+buildSidebar('p-fund');
+
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    tabs.forEach(t => t.classList.remove('on'));
+    allPages.forEach(p => p.classList.remove('on'));
+    tab.classList.add('on');
+    const pid = tab.dataset.page;
+    document.getElementById(pid).classList.add('on');
+    buildSidebar(pid);
+    if (pid === 'p-lab') setTimeout(() => { drawPayoff(); drawVolSurface(); }, 80);
+  });
+});
+
+// ─── MATH ───
+function normPDF(x){ return Math.exp(-0.5*x*x)/Math.sqrt(2*Math.PI); }
+function normCDF(x){
+  const t=1/(1+0.2316419*Math.abs(x));
+  const p=t*(0.319381530+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));
+  const r=1-normPDF(x)*p;
+  return x>=0?r:1-r;
+}
+function bsPrice(type,S,K,T,r,sigma){
+  if(T<=0.0001) return type==='call'?Math.max(S-K,0):Math.max(K-S,0);
+  const sq=sigma*Math.sqrt(T);
+  const d1=(Math.log(S/K)+(r+0.5*sigma*sigma)*T)/sq;
+  const d2=d1-sq;
+  if(type==='call') return S*normCDF(d1)-K*Math.exp(-r*T)*normCDF(d2);
+  return K*Math.exp(-r*T)*normCDF(-d2)-S*normCDF(-d1);
+}
+function bsGreeks(type,S,K,T,r,sigma){
+  if(T<0.002)T=0.002;
+  const sq=sigma*Math.sqrt(T);
+  const d1=(Math.log(S/K)+(r+0.5*sigma*sigma)*T)/sq;
+  const d2=d1-sq;
+  const sgn=type==='call'?1:-1;
+  const delta=sgn*normCDF(sgn*d1);
+  const gamma=normPDF(d1)/(S*sq);
+  const vega=S*Math.sqrt(T)*normPDF(d1)/100;
+  const theta=(-(S*sigma*normPDF(d1))/(2*Math.sqrt(T))-sgn*r*K*Math.exp(-r*T)*normCDF(sgn*d2))/365;
+  return{delta,gamma,vega,theta};
+}
+
+// ─── STRATEGY PAYOFFS ───
+const R=0.04;
+function stratPayoff(name,S,K1,K2,pm,iv,Td){
+  const T=Td/365,si=iv/100,p=pm,p2=pm*0.55;
+  const C=(K,sig)=>bsPrice('call',S,K,T,R,sig||si);
+  const P=(K,sig)=>bsPrice('put',S,K,T,R,sig||si);
+  switch(name){
+    case 'long_call':    return C(K1)-p;
+    case 'long_put':     return P(K1)-p;
+    case 'short_call':   return p-C(K1);
+    case 'short_put':    return p-P(K1);
+    case 'bull_call':    return C(K1)-C(K2)-(p-p2);
+    case 'bear_put':     return P(K1)-P(K2)-(p-p2);
+    case 'bull_put':     return (p-p2)-(P(K1)-P(K2));
+    case 'long_straddle':return C(K1)+P(K1)-2*p;
+    case 'short_straddle':return 2*p-C(K1)-P(K1);
+    case 'long_strangle': return C(K2)+P(K1)-(p+p2);
+    case 'short_strangle':return (p+p2)-C(K2)-P(K1);
+    case 'iron_condor':{
+      const lp2=K1-8,lp1=K1-2,lc1=K2+2,lc2=K2+8;
+      return p-(P(lp1)-P(lp2))-(C(lc1)-C(lc2));
+    }
+    case 'butterfly':{
+      const Km=(K1+K2)/2;
+      return C(K1)-2*C(Km)+C(K2)-p*0.4;
+    }
+    case 'risk_reversal': return C(K2)-P(K1);
+    case 'covered_call':  return (S-K1)+p-C(K2);
+    case 'collar':        return (S-K1)+P(K1*0.95)-C(K2);
+    case 'ratio_call':    return C(K1)-2*C(K2)+p*0.15;
+    case 'backspread':    return -C(K1)+2*C(K2)-p*0.15;
+    case 'calendar':{
+      const T2=(Td*2)/365;
+      return bsPrice('call',S,K1,T2,R,si)-bsPrice('call',S,K1,T,R,si)-p*0.4;
+    }
+    case 'diag':{
+      const T2=(Td*1.8)/365;
+      return bsPrice('call',S,K2,T2,R,si*1.05)-bsPrice('call',S,K1,T,R,si)-p*0.5;
+    }
+    default: return 0;
+  }
+}
+
+function stratGreeks(name,K1,K2,iv,Td){
+  const T=Td/365,si=iv/100;
+  const gc=(K)=>bsGreeks('call',K1,K,T,R,si);
+  const gp=(K)=>bsGreeks('put',K1,K,T,R,si);
+  const add=(a,b,s=1)=>({delta:a.delta+s*b.delta,gamma:a.gamma+s*b.gamma,vega:a.vega+s*b.vega,theta:a.theta+s*b.theta});
+  const neg=(a)=>({delta:-a.delta,gamma:-a.gamma,vega:-a.vega,theta:-a.theta});
+  const zero={delta:0,gamma:0,vega:0,theta:0};
+  switch(name){
+    case 'long_call':     return gc(K1);
+    case 'long_put':      return gp(K1);
+    case 'short_call':    return neg(gc(K1));
+    case 'short_put':     return neg(gp(K1));
+    case 'long_straddle': return add(gc(K1),gp(K1));
+    case 'short_straddle':return neg(add(gc(K1),gp(K1)));
+    case 'bull_call':     return add(gc(K1),gc(K2),-1);
+    case 'bear_put':      return add(gp(K1),gp(K2),-1);
+    case 'long_strangle': return add(gc(K2),gp(K1));
+    case 'short_strangle':return neg(add(gc(K2),gp(K1)));
+    case 'ratio_call':    return add(gc(K1),gc(K2),-2);
+    case 'backspread':    return add(add(zero,gc(K1),-1),gc(K2),2);
+    default: return {delta:0,gamma:0,vega:0,theta:0};
+  }
+}
+
+const meta={
+  long_call:    {gain:'Unlimited',loss:'−Premium',be:'K1 + Premium',np:'Debit',bias:'Bullish · Long Γ'},
+  long_put:     {gain:'K − Premium',loss:'−Premium',be:'K1 − Premium',np:'Debit',bias:'Bearish · Long Γ'},
+  short_call:   {gain:'+Premium',loss:'Unlimited',be:'K1 + Premium',np:'Credit',bias:'Bearish · Short Γ'},
+  short_put:    {gain:'+Premium',loss:'−(K−P)',be:'K1 − Premium',np:'Credit',bias:'Bullish · Short Γ'},
+  bull_call:    {gain:'K2−K1−Debit',loss:'−Debit',be:'K1 + Debit',np:'Debit',bias:'Mod. Bullish'},
+  bear_put:     {gain:'K1−K2−Debit',loss:'−Debit',be:'K1 − Debit',np:'Debit',bias:'Mod. Bearish'},
+  bull_put:     {gain:'+Net Credit',loss:'−(K1−K2−Credit)',be:'K1 − Credit',np:'Credit',bias:'Bullish / Neutral'},
+  long_straddle:{gain:'Unlimited',loss:'−2×Premium',be:'K ± 2×Prem',np:'Debit',bias:'Long Vol · Long Γ'},
+  short_straddle:{gain:'+2×Premium',loss:'Unlimited',be:'K ± 2×Prem',np:'Credit',bias:'Short Vol · Short Γ'},
+  long_strangle:{gain:'Unlimited',loss:'−Net Prem',be:'K1−P / K2+C',np:'Debit',bias:'Long Vol (cheaper)'},
+  short_strangle:{gain:'+Net Prem',loss:'Unlimited',be:'K1−P / K2+C',np:'Credit',bias:'Short Vol · Theta'},
+  iron_condor:  {gain:'+Credit',loss:'Spread−Credit',be:'Inner ± Credit',np:'Credit',bias:'Neutral · Short Vol'},
+  butterfly:    {gain:'Wing−Debit',loss:'−Debit',be:'K1+D / K2−D',np:'Debit',bias:'Neutral · Pin Trade'},
+  risk_reversal:{gain:'Unlimited',loss:'Put downside',be:'~Zero cost',np:'~Zero',bias:'Bullish · Skew'},
+  covered_call: {gain:'K2−S₀+C',loss:'−S₀+C',be:'S₀ − C',np:'Credit',bias:'Neutral/Bullish · Yield'},
+  collar:       {gain:'K2−S₀',loss:'S₀−K_put',be:'~S₀',np:'~Zero',bias:'Neutral Hedge'},
+  ratio_call:   {gain:'K2−K1+Cr',loss:'Unlimited above',be:'Two breakevens',np:'Credit/Zero',bias:'Mod. Bullish · Short wing'},
+  backspread:   {gain:'Unlimited',loss:'K2−K1−D',be:'Two breakevens',np:'Debit/Credit',bias:'Long Tail · Long Vol'},
+  calendar:     {gain:'Forward vol carry',loss:'−Net Debit',be:'Near K1',np:'Debit',bias:'Neutral · Long term vol'},
+  diag:         {gain:'Directional + vol',loss:'−Net Debit',be:'Near K2 long-term',np:'Debit',bias:'Directional + vol'},
+};
+
+// ─── PAYOFF CHART ───
+let pChart=null;
+function drawPayoff(){
+  const strat=document.getElementById('pStrat').value;
+  const K1=+document.getElementById('rK1').value;
+  const K2=+document.getElementById('rK2').value;
+  const pm=+document.getElementById('rPm').value;
+  const iv=+document.getElementById('rIV').value;
+  const Td=+document.getElementById('rT').value;
+
+  const lo=Math.min(K1,K2)*0.76,hi=Math.max(K1,K2)*1.27;
+  const spots=[];
+  for(let s=lo;s<=hi;s+=(hi-lo)/140) spots.push(+s.toFixed(2));
+  const pnl=spots.map(s=>+stratPayoff(strat,s,K1,K2,pm,iv,Td).toFixed(3));
+
+  const m=meta[strat]||{};
+  document.getElementById('sg').textContent=m.gain||'—';
+  document.getElementById('sl').textContent=m.loss||'—';
+  document.getElementById('sbe').textContent=m.be||'—';
+  document.getElementById('snp').textContent=m.np||'—';
+  document.getElementById('sbias').textContent=m.bias||'—';
+
+  const gk=stratGreeks(strat,K1,K2,iv,Td);
+  document.getElementById('gk-delta').textContent=gk.delta.toFixed(3);
+  document.getElementById('gk-gamma').textContent=gk.gamma.toFixed(4);
+  document.getElementById('gk-theta').textContent=gk.theta.toFixed(3);
+  document.getElementById('gk-vega').textContent=gk.vega.toFixed(3);
+  const gt=gk.theta!==0?(gk.gamma/Math.abs(gk.theta)).toFixed(2):'∞';
+  document.getElementById('gk-gt').textContent=gt;
+
+  const ctx=document.getElementById('pChart').getContext('2d');
+  if(pChart)pChart.destroy();
+  pChart=new Chart(ctx,{
+    type:'line',
+    data:{labels:spots.map(s=>s.toFixed(1)),datasets:[
+      {label:'P&L',data:pnl,borderColor:'#c8a84b',borderWidth:2.5,pointRadius:0,
+       fill:{target:{value:0},above:'rgba(62,201,138,0.07)',below:'rgba(224,85,85,0.07)'},tension:0.15},
+      {label:'',data:spots.map(()=>0),borderColor:'rgba(255,255,255,0.1)',borderWidth:1,pointRadius:0,borderDash:[4,4]}
+    ]},
+    options:{responsive:true,animation:{duration:200},interaction:{mode:'index',intersect:false},
+      plugins:{legend:{display:false},
+        tooltip:{backgroundColor:'#0e1424',borderColor:'rgba(255,255,255,0.1)',borderWidth:1,
+          titleColor:'#c8a84b',bodyColor:'#dde2ef',
+          callbacks:{title:c=>`Spot: ${c[0].label}`,label:c=>c.datasetIndex===0?`P&L: ${(+c.raw).toFixed(2)}`:null}}},
+      scales:{
+        x:{ticks:{color:'#5e6880',font:{family:'IBM Plex Mono',size:10},maxTicksLimit:12},grid:{color:'rgba(255,255,255,0.03)'},border:{color:'rgba(255,255,255,0.06)'}},
+        y:{ticks:{color:'#5e6880',font:{family:'IBM Plex Mono',size:10}},grid:{color:'rgba(255,255,255,0.03)'},border:{color:'rgba(255,255,255,0.06)'}}
+      }
+    }
+  });
+}
+
+// ─── VOL SURFACE ───
+let vsChart=null;
+function drawVolSurface(){
+  const atm=+document.getElementById('rATM').value;
+  const skew=+document.getElementById('rSkew').value;
+  const conv=+document.getElementById('rConv').value;
+  const term=+document.getElementById('rTerm').value;
+
+  const strikes=[-20,-15,-10,-7,-4,-2,0,2,4,7,10,15,20];
+  const expiries=[7,14,30,60,90,180,252];
+  const colors=['#c8a84b','#e89a3c','#e05555','#9b7fe8','#5a9cf5','#2ec4a9','#3ec98a'];
+
+  const datasets=expiries.map((T,ti)=>{
+    const tFactor=Math.sqrt(T/30);
+    const termAdj=term*(T-30)/365;
+    const data=strikes.map(dk=>{
+      const vol=atm+termAdj+skew*(dk/100)*100/(1+Math.abs(dk)*0.08)+conv*(dk*dk)/(100*(1+Math.abs(dk)*0.05));
+      return Math.max(vol,0.5);
+    });
+    return{label:`${T}d`,data,borderColor:colors[ti],borderWidth:1.8,pointRadius:2.5,pointBackgroundColor:colors[ti],tension:0.4};
+  });
+
+  const ctx=document.getElementById('vsChart').getContext('2d');
+  if(vsChart)vsChart.destroy();
+  vsChart=new Chart(ctx,{
+    type:'line',
+    data:{labels:strikes.map(k=>k===0?'ATM':(k>0?`+${k}%`:`${k}%`)),datasets},
+    options:{responsive:true,animation:{duration:150},
+      plugins:{legend:{labels:{color:'#9aa3bc',font:{family:'IBM Plex Mono',size:10},boxWidth:12}},
+        tooltip:{backgroundColor:'#0e1424',borderColor:'rgba(255,255,255,0.1)',borderWidth:1,titleColor:'#c8a84b',bodyColor:'#dde2ef',
+          callbacks:{label:c=>`${c.dataset.label}: ${c.raw.toFixed(1)}%`}}},
+      scales:{
+        x:{title:{display:true,text:'Moneyness (% from ATM)',color:'#5e6880',font:{size:10,family:'IBM Plex Mono'}},
+           ticks:{color:'#5e6880',font:{family:'IBM Plex Mono',size:10}},grid:{color:'rgba(255,255,255,0.03)'},border:{color:'rgba(255,255,255,0.06)'}},
+        y:{title:{display:true,text:'Implied Vol %',color:'#5e6880',font:{size:10,family:'IBM Plex Mono'}},
+           ticks:{color:'#5e6880',font:{family:'IBM Plex Mono',size:10}},grid:{color:'rgba(255,255,255,0.03)'},border:{color:'rgba(255,255,255,0.06)'}}
+      }
+    }
+  });
+}
+
+// ─── CONTROLS ───
+['pStrat','rK1','rK2','rPm','rIV','rT'].forEach(id=>{
+  document.getElementById(id).addEventListener('input',function(){
+    if(id==='rK1') document.getElementById('cv-k1').textContent=this.value;
+    if(id==='rK2') document.getElementById('cv-k2').textContent=this.value;
+    if(id==='rPm') document.getElementById('cv-pm').textContent=this.value;
+    if(id==='rIV') document.getElementById('cv-iv').textContent=this.value;
+    if(id==='rT')  document.getElementById('cv-T').textContent=this.value;
+    drawPayoff();
+  });
+});
+['rATM','rSkew','rConv','rTerm'].forEach(id=>{
+  document.getElementById(id).addEventListener('input',function(){
+    if(id==='rATM')  document.getElementById('cv-atm').textContent=this.value;
+    if(id==='rSkew') document.getElementById('cv-skew').textContent=this.value;
+    if(id==='rConv') document.getElementById('cv-conv').textContent=this.value;
+    if(id==='rTerm') document.getElementById('cv-term').textContent=this.value;
+    drawVolSurface();
+  });
+});
+</script>
+</body>
+</html>
